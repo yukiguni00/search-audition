@@ -917,7 +917,13 @@
       "url": "https://ticket.fany.lol/event/detail/23168",
       "streamingNote": "※配信はありません",
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
-    }
+    },
+    "qualifiedPerformers": [
+      "パウパッド",
+      "大石",
+      "ひぐちこうめ"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-12-02-1930-agari-stage",
