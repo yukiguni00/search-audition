@@ -2012,29 +2012,39 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "白夜日和"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "ハテナビヨリ"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "テキーラカンガルー",
+          "メルティ"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "白夜日和"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ"
       }
     ],
     "ticket": {
@@ -2043,7 +2053,8 @@
       "purchaseNote": "※出演者からのチケット取り置き可能",
       "streamingNote": "※配信はございません",
       "saleInfo": "一般発売：2026年11月20日（金）10:00～"
-    }
+    },
+    "eventNotice": "※結果発表では最優秀者「白夜日和」、事前香盤では「白夜花火」と記載されています。正式な表記は未確認です。"
   },
   {
     "id": "2026-12-04-1830-audition-1st-east",
@@ -2296,15 +2307,20 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "鈴木ララバイ"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "オトメゴコロ",
+          "おじさんとおばさん"
+        ],
         "label": "2位"
       },
       {
@@ -2314,11 +2330,14 @@
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "鈴木ララバイ"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ"
       }
     ],
     "ticket": {
@@ -2327,7 +2346,8 @@
       "purchaseNote": "※出演者からのチケット取り置き可能",
       "streamingNote": "※配信はございません",
       "saleInfo": "一般発売：2026年11月20日（金）10:00～"
-    }
+    },
+    "eventNotice": "※第3位は結果発表に記載がありません。"
   },
   {
     "id": "2026-12-07-1600-audition-1st-east",

@@ -5,11 +5,11 @@ const resultFields = ['qualifiedPerformers', 'additionalQualifiedPerformers', 'q
 
 function agariResults(ranks, schedule = {}) {
   if (ranks) {
-    assert.equal(ranks.length, 3, '最優秀・2位・3位');
+    assert.ok(Array.isArray(ranks) && (ranks.length === 2 || ranks.length === 3), '最優秀・2位（3位は発表がある場合のみ）');
     for (const rank of ranks) assert.ok(Array.isArray(rank) && rank.length, '各順位の受賞者が必要');
   }
   const results = ['最優秀者', '2位', '3位'].map((label, index) => ({
-    status: ranks ? 'ranked' : 'pending', displayStyle: 'qualified', performers: ranks?.[index] ?? [], label,
+    status: ranks?.[index] ? 'ranked' : 'pending', displayStyle: 'qualified', performers: ranks?.[index] ?? [], label,
   }));
   results.push({
     status: ranks ? 'advanced' : 'pending', displayStyle: 'next-stage', performers: ranks?.[0] ?? [],

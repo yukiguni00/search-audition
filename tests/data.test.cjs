@@ -120,3 +120,36 @@ test('月別と集約が一緒に誤っていても独立監査が結果と既�
   assert.throws(() => auditAnnouncements(all, audit), /audit-test-only 既存公演の欠落/);
   assert.throws(() => checkEvents([{...event, qualifiedNextStageDate:'2099-02-30'}]), /進出日/);
 });
+
+test('アガり！の発表が2位までの場合も独立監査で順位と進出を厳密に確認する', () => {
+  const {auditAnnouncements, agariResults} = require('./helpers/results-audit.cjs');
+  const audit = readJSON('tests/audit/announcements.json');
+  const id = 'audit-agari-two-ranks-test-only';
+  const show = {eventType:'agari-stage', title:'検証用', date:'2099-01-01', time:'17:00'};
+  audit.events[id] = {show, ranks:[['甲'], ['乙','丙']]};
+  const stageResults = [
+    {status:'ranked', displayStyle:'qualified', performers:['甲'], label:'最優秀者'},
+    {status:'ranked', displayStyle:'qualified', performers:['乙','丙'], label:'2位'},
+    {status:'pending', displayStyle:'qualified', performers:[], label:'3位'},
+    {status:'advanced', displayStyle:'next-stage', performers:['甲'], nextEventType:'sarani-agari-stage', label:'サラに！アガり！ステージ出場権', nextEventTitle:'サラに！アガり！ステージ'},
+  ];
+  const event = {id, ...show, performers:['甲','乙','丙','丁'], stageResults};
+  auditAnnouncements([...all, event], audit);
+  const html = app.context.getStageResultsHTML(event, []);
+  assert.equal((html.match(/class="qualified-performers /g) || []).length, 2);
+  assert.ok(!html.includes('>3位</div>') && !html.includes('該当者なし'));
+  assert.match(html, /サラに！アガり！ステージ出場権/);
+  for (const [index, change] of [
+    [1, {performers:['乙']}],
+    [2, {status:'ranked', performers:['丁']}],
+    [2, {status:'none'}],
+    [3, {performers:['乙']}],
+  ]) {
+    const wrong = stageResults.map((r,i) => i === index ? {...r, ...change} : r);
+    assert.throws(() => auditAnnouncements([...all, {...event, stageResults:wrong}], audit), /audit-agari-two-ranks-test-only 公式発表/);
+  }
+  for (const ranks of [[], [['甲']], [[], ['乙']], [['甲'], []], [['甲'], ['乙'], []], [['甲'], ['乙'], ['丙'], ['丁']]]) {
+    assert.throws(() => agariResults(ranks));
+  }
+  assert.deepEqual(agariResults([['甲'], ['乙','丙'], ['丁']]).slice(0,3).map(r=>r.performers), [['甲'], ['乙','丙'], ['丁']]);
+});
