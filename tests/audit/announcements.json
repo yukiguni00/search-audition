@@ -67,6 +67,14 @@
     "2026-12-04-1600-audition-1st-east": {"qualifiedPerformers": ["また会えると思ったから"], "qualifiedNextStageDate": "2026-12-23"},
     "2026-12-04-1830-audition-1st-east": {"qualifiedPerformers": [], "qualifiedResult": "none"},
     "2026-12-04-1700-agari-stage": {"ranks": [["白夜日和"], ["ハテナビヨリ"], ["テキーラカンガルー", "メルティ"]]},
-    "2026-12-04-1930-agari-stage": {"ranks": [["鈴木ララバイ"], ["オトメゴコロ", "おじさんとおばさん"]]}
+    "2026-12-04-1930-agari-stage": {"ranks": [["鈴木ララバイ"], ["オトメゴコロ", "おじさんとおばさん"]]},
+    "2026-12-07-1600-audition-1st-east": {
+      "qualifiedPerformers": [
+        "ボニータ",
+        "いちねん",
+        "こしあんな"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
+    }
   }
 }
