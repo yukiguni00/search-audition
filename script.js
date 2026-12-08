@@ -1519,6 +1519,7 @@ function getTicketInfo(ev) {
     purchaseNote: ticket.purchaseNote ?? ev.ticketNote ?? "",
     priceInfo: ticket.priceInfo ?? ev.ticketPriceInfo ?? "",
     saleInfo: ticket.saleInfo ?? ev.ticketSaleInfo ?? "",
+    presaleInfo: ticket.presaleInfo ?? "",
     links: Array.isArray(ticket.links)
       ? ticket.links
       : (Array.isArray(ev.ticketLinks) ? ev.ticketLinks : []),
@@ -1560,6 +1561,9 @@ function getTicketLinkHTML(ev, targetId) {
   }
   if (targetId !== "results") return "";
 
+  // Use the existing compact ticket style for challenge cards with explicit presale information.
+  // Do not infer performer reservations or streaming availability from other event types.
+  const unifiedChallenge = ev.eventType === "kakeru-challenge-east" && Boolean(ticket.url && ticket.presaleInfo) && !ticket.links.length;
   const notePart = ticket.purchaseNote
     ? `<div class="ticket-extra-note">${escapeHTML(ticket.purchaseNote)}</div>`
     : "";
@@ -1579,7 +1583,9 @@ function getTicketLinkHTML(ev, targetId) {
       </div>
     `;
   } else if (ticket.url) {
-    if (ticket.linkLabel) {
+    if (unifiedChallenge) {
+      linkPart = `<div class="ticket-purchase-link"><div>チケットの購入は <a href="${escapeHTML(ticket.url)}" target="_blank" rel="noopener noreferrer">FANY</a></div></div>`;
+    } else if (ticket.linkLabel) {
       linkPart = `
         <div class="ticket-purchase-link">
           購入：
@@ -1638,11 +1644,17 @@ function getTicketLinkHTML(ev, targetId) {
     ? `<div class="ticket-sale-info">${escapeHTML(ticket.saleInfo)}</div>`
     : "";
 
-  const parts = [notePart, pricePart, linkPart, streamingPart, salePart].filter((part) => part && part.trim());
+  const presalePart = ticket.presaleInfo
+    ? `<div class="ticket-sale-info">${escapeHTML(ticket.presaleInfo)}</div>`
+    : "";
+  const parts = (unifiedChallenge
+    ? [linkPart, notePart, pricePart, presalePart, salePart, streamingPart]
+    : [notePart, pricePart, linkPart, streamingPart, presalePart, salePart]
+  ).filter((part) => part && part.trim());
 
   if (!parts.length) return "";
 
-  return `<div class="ticket-note">${parts.join("")}</div>`;
+  return `<div class="ticket-note${unifiedChallenge ? " ticket-note-unified" : ""}">${parts.join("")}</div>`;
 }
 
 function buildEventCardHTML(ev, targetId, favorites) {

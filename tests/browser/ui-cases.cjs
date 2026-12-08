@@ -147,6 +147,33 @@ for(const width of [1280,390,375,320]){
 }
 
 for(const width of [1280,390,375,320]){
+  test('翔チャレンジのチケット共通書式・先行受付・配信 '+width+'px',{timeout:60000},async()=>{
+    const {context,page,errors}=await openPage(width,'2026-12-08T03:00:00Z',{live:true});
+    try{
+      const event=readJSON('data/events.json').find(e=>e.id==='2027-01-08-1930-kakeru-challenge-east');
+      assert.ok(event);
+      await page.locator('#eventType').selectOption('kakeru-challenge-east');
+      await page.locator('#month').selectOption('1');
+      await page.locator('#day').selectOption('8');
+      const card=page.locator('#event-'+event.id);
+      if (event.eventNotice) assert.equal(await card.locator('.event-notice').textContent(),event.eventNotice);
+      const note=card.locator('.ticket-note-unified');
+      assert.equal(await note.count(),1);
+      assert.equal(await note.locator('.ticket-purchase-link > div').textContent(),'チケットの購入は FANY');
+      assert.equal(await note.locator('.ticket-purchase-link a').getAttribute('href'),event.ticket.url);
+      assert.deepEqual(await note.locator('.ticket-sale-info').allTextContents(),[event.ticket.presaleInfo,event.ticket.saleInfo]);
+      assert.deepEqual(await note.locator('.ticket-purchase-link, .ticket-sale-info, .ticket-streaming-note, .ticket-streaming-link').evaluateAll(nodes=>nodes.map(el=>el.className)),['ticket-purchase-link','ticket-sale-info','ticket-sale-info',event.ticket.streamingUrl?'ticket-streaming-link':'ticket-streaming-note']);
+      if (!event.ticket.streamingUrl) assert.equal(await note.locator('.ticket-streaming-note').textContent(),event.ticket.streamingNote);
+      if (!event.ticket.purchaseNote) assert.doesNotMatch(await note.textContent(),/取り置き/);
+      const computed=await note.evaluate(el=>[...el.querySelectorAll('.ticket-purchase-link > div, .ticket-purchase-link a, .ticket-sale-info, .ticket-streaming-note')].map(n=>({size:getComputedStyle(n).fontSize,weight:getComputedStyle(n).fontWeight})));
+      assert.ok(computed.length>=4 && computed.every(x=>x.size==='12px'&&x.weight==='400'),JSON.stringify(computed));
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'横はみ出しなし');
+      assert.deepEqual(errors,[]);
+    }finally{await context.close();}
+  });
+}
+
+for(const width of [1280,390,375,320]){
   test('12月の2組判読不可: 両候補で検索・1枠お気に入り・URL復元 '+width+'px',{timeout:60000},async()=>{
     const {context,page,errors}=await openPage(width,'2026-11-18T03:00:00Z');
     try{
@@ -678,7 +705,7 @@ for (const width of [1280,320]) {
       await openSearchURL(page,`${baseURL}/?noanalytics=1&month=10&unknown=drop#contact`);
       assert.equal(new URL(page.url()).hash,'#contact');
       assert.equal(new URL(page.url()).searchParams.get('unknown'),null);
-      assert.equal(await page.locator('script[src^="script.js?"]').getAttribute('src'),'script.js?v=20261120-sarani-ticket-four-lines');
+      assert.equal(await page.locator('script[src^="script.js?"]').getAttribute('src'),'script.js?v=20261208-challenge-ticket-format');
       await page.locator('#day').selectOption('30');
       await page.locator('#nameQuery').fill(backupNames[0]);
       await page.waitForFunction(name=>new URL(location.href).searchParams.get('name')===name,backupNames[0]);
