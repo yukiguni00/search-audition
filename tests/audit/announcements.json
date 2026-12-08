@@ -87,13 +87,13 @@
         "venue": "渋谷よしもと漫才劇場",
         "lineupOrder": false,
         "performers": [],
-        "eventNotice": "※12月23日のオーディション2ndステージからの進出者は未発表です。既存の劇場所属芸人・MCは掲載対象外です。",
+        "eventNotice": "※12月23日のオーディション2ndステージにて進出者が決定します。劇場所属芸人・MCは掲載対象外です。",
         "ticket": {
           "url": "https://ticket.fany.lol/event/detail/23561/60128",
           "linkLabel": "FANYチケット",
           "saleInfo": "※FANY一般発売：12月13日(日)10:00〜",
-          "streamingNote": "※配信あり（12月13日(日)10:00〜発売）",
-          "presaleInfo": "※プレミアム会員・FANY ID会員先行受付：12月9日(水)11:00〜12月11日(金)11:00"
+          "streamingNote": "※配信あり",
+          "presaleInfo": "※FANY先行受付：12月9日(水)11:00〜12月11日(金)11:00"
         }
       }
     }

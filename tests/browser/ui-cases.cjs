@@ -155,7 +155,9 @@ for(const width of [1280,390,375,320]){
       await page.locator('#eventType').selectOption('kakeru-challenge-east');
       await page.locator('#month').selectOption('1');
       await page.locator('#day').selectOption('8');
-      const note=page.locator('#event-'+event.id+' .ticket-note-unified');
+      const card=page.locator('#event-'+event.id);
+      if (event.eventNotice) assert.equal(await card.locator('.event-notice').textContent(),event.eventNotice);
+      const note=card.locator('.ticket-note-unified');
       assert.equal(await note.count(),1);
       assert.equal(await note.locator('.ticket-purchase-link > div').textContent(),'チケットの購入は FANY');
       assert.equal(await note.locator('.ticket-purchase-link a').getAttribute('href'),event.ticket.url);
