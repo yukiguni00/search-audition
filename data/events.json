@@ -23509,5 +23509,25 @@
       "streamingNote": "※配信はございません",
       "saleInfo": "一般発売：2026年11月20日（金）10:00～"
     }
+  },
+  {
+    "id": "2027-01-08-1930-kakeru-challenge-east",
+    "eventType": "kakeru-challenge-east",
+    "title": "Kakeru翔チャレンジバトルEAST",
+    "date": "2027-01-08",
+    "month": 1,
+    "day": 8,
+    "time": "19:30",
+    "timeMinutes": 1170,
+    "venue": "渋谷よしもと漫才劇場",
+    "lineupOrder": false,
+    "performers": [],
+    "eventNotice": "※12月23日のオーディション2ndステージからの進出者は未発表です。既存の劇場所属芸人・MCは掲載対象外です。",
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/23561/60128",
+      "linkLabel": "FANYチケット",
+      "saleInfo": "プレミアム会員・FANY ID会員先行抽選：12月9日(水)11:00〜12月11日(金)11:00 ／ 一般発売・オンラインチケット発売：12月13日(日)10:00",
+      "streamingNote": "※オンライン配信あり"
+    }
   }
 ]

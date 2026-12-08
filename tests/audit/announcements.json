@@ -77,6 +77,24 @@
       "qualifiedNextStageDate": "2026-12-23"
     },
     "2026-12-07-1830-audition-1st-east": {"qualifiedPerformers": ["エルガジュラ"], "qualifiedNextStageDate": "2026-12-23"},
-    "2026-12-07-1700-agari-stage": {"ranks": [["サクラダ前線"], ["ウルトラスーパーコバタナックス"], ["まぼろし組"]]}
+    "2026-12-07-1700-agari-stage": {"ranks": [["サクラダ前線"], ["ウルトラスーパーコバタナックス"], ["まぼろし組"]]},
+    "2027-01-08-1930-kakeru-challenge-east": {
+      "show": {
+        "eventType": "kakeru-challenge-east",
+        "date": "2027-01-08",
+        "time": "19:30",
+        "title": "Kakeru翔チャレンジバトルEAST",
+        "venue": "渋谷よしもと漫才劇場",
+        "lineupOrder": false,
+        "performers": [],
+        "eventNotice": "※12月23日のオーディション2ndステージからの進出者は未発表です。既存の劇場所属芸人・MCは掲載対象外です。",
+        "ticket": {
+          "url": "https://ticket.fany.lol/event/detail/23561/60128",
+          "linkLabel": "FANYチケット",
+          "saleInfo": "プレミアム会員・FANY ID会員先行抽選：12月9日(水)11:00〜12月11日(金)11:00 ／ 一般発売・オンラインチケット発売：12月13日(日)10:00",
+          "streamingNote": "※オンライン配信あり"
+        }
+      }
+    }
   }
 }
