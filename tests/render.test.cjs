@@ -22,6 +22,7 @@ test('全公演: カード会場・発売情報・チケットURLを元データ
       ) : ticket.saleInfo;
       assert.ok(html.includes(escaped(expected)), ev.id);
     }
+    if (ticket.presaleInfo) assert.ok(html.includes(escaped(ticket.presaleInfo)), ev.id);
     for (const url of [ticket.url, ...ticket.links.map(l => l.url)].filter(Boolean)) {
       // A links array takes precedence over the single-URL representation.
       if (ticket.links.length && url === ticket.url) continue;
@@ -29,6 +30,26 @@ test('全公演: カード会場・発売情報・チケットURLを元データ
     }
   }
 });
+test('チャレンジの先行受付つきチケットは共通書式・取り置きと配信は元データどおり', () => {
+  const a = loadApp();
+  const ev = {eventType:'kakeru-challenge-east', date:'2099-01-08', ticket:{
+    url:'https://example.com/ticket', linkLabel:'FANYチケット',
+    presaleInfo:'先行受付 <確認>', saleInfo:'一般発売', streamingNote:'※配信あり',
+  }};
+  const html = a.context.getTicketLinkHTML(ev, 'results');
+  assert.ok(html.includes('class="ticket-note ticket-note-unified"'));
+  assert.match(html, /チケットの購入は .*?>FANY<\/a>/);
+  const fragments = ['先行受付 &lt;確認&gt;', '一般発売', '※配信あり'];
+  assert.ok(fragments.every(x => html.includes(x)));
+  assert.ok(fragments.every((x, i) => i === 0 || html.indexOf(x) > html.indexOf(fragments[i-1])));
+  assert.doesNotMatch(html, /取り置き|配信はありません/);
+  const noStreaming = {...ev, ticket:{...ev.ticket, streamingNote:''}};
+  assert.doesNotMatch(a.context.getTicketLinkHTML(noStreaming, 'results'), /配信あり|配信はありません/);
+  const legacy = {...ev, ticket:{...ev.ticket, presaleInfo:''}};
+  assert.doesNotMatch(a.context.getTicketLinkHTML(legacy, 'results'), /ticket-note-unified/);
+  assert.equal(a.context.getTicketLinkHTML(ev, 'archive'), '');
+});
+
 test('会場短縮名と未設定時の正式名はカードで表示、お気に入りは会場を省略', () => {
   for (const display of ["短い会場名", undefined, '']) {
     const a = loadApp();
