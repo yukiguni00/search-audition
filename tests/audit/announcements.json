@@ -202,6 +202,54 @@
         "ゴーヤゴー"
       ],
       "qualifiedNextStageDate": "2026-12-23"
+    },
+    "2026-12-23-1330-audition-2nd-east-1": {
+      "show": {
+        "eventType": "audition-2nd-east",
+        "date": "2026-12-23",
+        "time": "13:30",
+        "title": "オーディション2ndステージ EAST 第一部",
+        "venue": "R'sアートコート（労音大久保会館）",
+        "openTime": "13:15",
+        "performers": [],
+        "ticket": {
+          "purchaseNote": "前売自由席1,500円",
+          "saleInfo": "一般発売：12月19日(土)10:00〜12月22日(火)23:59",
+          "url": "https://ticket.fany.lol/reception/74753"
+        }
+      }
+    },
+    "2026-12-23-1630-audition-2nd-east-2": {
+      "show": {
+        "eventType": "audition-2nd-east",
+        "date": "2026-12-23",
+        "time": "16:30",
+        "title": "オーディション2ndステージ EAST 第二部",
+        "venue": "R'sアートコート（労音大久保会館）",
+        "openTime": "16:15",
+        "performers": [],
+        "ticket": {
+          "purchaseNote": "前売自由席1,500円",
+          "saleInfo": "一般発売：12月19日(土)10:00〜12月22日(火)23:59",
+          "url": "https://ticket.fany.lol/reception/74753"
+        }
+      }
+    },
+    "2026-12-23-1930-audition-2nd-east-3": {
+      "show": {
+        "eventType": "audition-2nd-east",
+        "date": "2026-12-23",
+        "time": "19:30",
+        "title": "オーディション2ndステージ EAST 第三部",
+        "venue": "R'sアートコート（労音大久保会館）",
+        "openTime": "19:15",
+        "performers": [],
+        "ticket": {
+          "purchaseNote": "前売自由席1,500円",
+          "saleInfo": "一般発売：12月19日(土)10:00〜12月22日(火)23:59",
+          "url": "https://ticket.fany.lol/reception/74753"
+        }
+      }
     }
   }
 }
