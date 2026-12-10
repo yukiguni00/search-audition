@@ -4066,29 +4066,38 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "野澤輸出"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "マサムネ"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "ストロングブルジュニア"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "野澤輸出"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ"
       }
     ],
     "ticket": {
@@ -4097,7 +4106,8 @@
       "purchaseNote": "※出演者からのチケット取り置き可能",
       "streamingNote": "※配信はございません",
       "saleInfo": "一般発売：2026年11月20日（金）10:00～"
-    }
+    },
+    "eventNotice": "※結果発表では第2位「マサムネ」とされていますが、事前香盤の出演者欄には記載がありません。"
   },
   {
     "id": "2026-12-10-1600-audition-1st-east",
