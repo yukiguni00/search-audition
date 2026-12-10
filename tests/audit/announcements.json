@@ -181,6 +181,27 @@
           "ストロングブルジュニア"
         ]
       ]
+    },
+    "2026-12-10-1600-audition-1st-east": {
+      "qualifiedPerformers": [
+        "でっかい！くぼた",
+        "しゃちほこダイナソー"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
+    },
+    "2026-12-10-1830-audition-1st-east": {
+      "show": {
+        "eventType": "audition-1st-east",
+        "date": "2026-12-10",
+        "time": "18:30",
+        "title": "オーディション1stステージ EAST",
+        "eventNotice": "※結果発表では合格者「りとるハーツ」とされていますが、事前香盤の出演者欄には記載がありません。"
+      },
+      "qualifiedPerformers": [
+        "りとるハーツ",
+        "ゴーヤゴー"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
     }
   }
 }
