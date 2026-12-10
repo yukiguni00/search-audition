@@ -161,6 +161,26 @@
         ]
       ]
     },
-    "2026-12-09-1830-audition-1st-east": {"qualifiedPerformers": ["ネネネ", "ガチ銀河", "おもいで岬"], "qualifiedNextStageDate": "2026-12-23"}
+    "2026-12-09-1830-audition-1st-east": {"qualifiedPerformers": ["ネネネ", "ガチ銀河", "おもいで岬"], "qualifiedNextStageDate": "2026-12-23"},
+    "2026-12-09-1930-agari-stage": {
+      "show": {
+        "eventType": "agari-stage",
+        "date": "2026-12-09",
+        "time": "19:30",
+        "title": "アガり！ステージ",
+        "eventNotice": "※結果発表では第2位「マサムネ」とされていますが、事前香盤の出演者欄には記載がありません。"
+      },
+      "ranks": [
+        [
+          "野澤輸出"
+        ],
+        [
+          "マサムネ"
+        ],
+        [
+          "ストロングブルジュニア"
+        ]
+      ]
+    }
   }
 }
