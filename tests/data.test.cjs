@@ -62,11 +62,12 @@ test('2026-10-30の開場時刻、発売情報と各部FANYリンクの対応を
   }
 });
 
-test('既知例外は指定3組だけ。例外なしではFAIL、指定した場合だけPASS', () => {
+test('既知例外は指定4組だけ。例外なしではFAIL、指定した場合だけPASS', () => {
   assert.deepEqual(exceptions.map(({eventId, performerName, field}) => [eventId, performerName, field]), [
     ['2026-10-15-1600-audition-1st-east', 'ZAZY', 'qualifiedPerformers'],
     ['2026-10-19-1830-audition-1st-east', '烏骨鶏', 'qualifiedPerformers'],
     ['2026-10-20-1830-audition-1st-east', 'つつがないね', 'qualifiedPerformers'],
+    ['2026-12-10-1830-audition-1st-east', 'りとるハーツ', 'qualifiedPerformers'],
   ]);
   for (const rule of exceptions) {
     const ev = all.find(ev => ev.id === rule.eventId);
@@ -79,7 +80,7 @@ test('既知例外は指定3組だけ。例外なしではFAIL、指定した場
   }
 });
 test('架空の新規合格者不一致は、既知例外と同じ公演でも別公演でもFAIL', () => {
-  for (const eventId of [exceptions[0].eventId, '2026-10-15-1830-audition-1st-east']) {
+  for (const eventId of [exceptions[0].eventId, '2026-10-15-1830-audition-1st-east', '2026-12-10-1830-audition-1st-east']) {
     for (const field of ['qualifiedPerformers', 'additionalQualifiedPerformers']) {
       const fixture = structuredClone(all);
       fixture.find(ev => ev.id === eventId)[field] ??= [];
