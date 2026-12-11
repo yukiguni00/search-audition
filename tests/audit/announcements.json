@@ -250,6 +250,52 @@
           "url": "https://ticket.fany.lol/reception/74753"
         }
       }
+    },
+    "2026-12-11-1600-audition-1st-east": {
+      "qualifiedPerformers": [
+        "にしだっくす",
+        "バイバイスプリット"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
+    },
+    "2026-12-11-1830-audition-1st-east": {
+      "qualifiedPerformers": [
+        "ストロングブルジュニア"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
+    },
+    "2026-12-11-1700-agari-stage": {
+      "show": {
+        "eventType": "agari-stage",
+        "date": "2026-12-11",
+        "time": "17:00",
+        "title": "アガり！ステージ",
+        "eventNotice": "※結果発表では最優秀者「金剛ニッチ」と記載されていますが、事前香盤およびM-1グランプリ公式のコンビ情報に基づき「金銅ニッチ」に修正して掲載しています。"
+      },
+      "ranks": [
+        [
+          "金銅ニッチ"
+        ],
+        [
+          "ネネネ"
+        ],
+        [
+          "高橋ごとき"
+        ]
+      ]
+    },
+    "2026-12-11-1930-agari-stage": {
+      "ranks": [
+        [
+          "サンライズ"
+        ],
+        [
+          "ただならぬ刀"
+        ],
+        [
+          "2人のトイボックス"
+        ]
+      ]
     }
   }
 }
