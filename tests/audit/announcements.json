@@ -296,6 +296,60 @@
           "2人のトイボックス"
         ]
       ]
+    },
+    "2026-12-12-1700-kiwami-grand-battle-east-1": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2026-12-12",
+        "time": "17:00",
+        "title": "グランドバトルEAST 第一部",
+        "openTime": "16:45",
+        "endTime": "19:00",
+        "performers": [
+          "コロネケン",
+          "そいそ〜す"
+        ]
+      }
+    },
+    "2026-12-12-2015-kiwami-grand-battle-east-2": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2026-12-12",
+        "time": "20:15",
+        "title": "グランドバトルEAST 第二部",
+        "openTime": "20:00",
+        "endTime": "22:15",
+        "performers": [
+          "ジェーン"
+        ]
+      }
+    },
+    "2026-12-13-1700-kiwami-grand-battle-east-3": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2026-12-13",
+        "time": "17:00",
+        "title": "グランドバトルEAST 第三部",
+        "openTime": "16:45",
+        "endTime": "19:00",
+        "performers": [
+          "パピヨン"
+        ]
+      }
+    },
+    "2026-12-13-2015-kiwami-grand-battle-east-4": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2026-12-13",
+        "time": "20:15",
+        "title": "グランドバトルEAST 第四部",
+        "openTime": "20:00",
+        "endTime": "22:15",
+        "performers": [
+          "ZAZY",
+          "スーズ"
+        ]
+      }
     }
   }
 }
