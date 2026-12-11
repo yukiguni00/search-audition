@@ -4722,7 +4722,12 @@
       "url": "https://ticket.fany.lol/event/detail/23168",
       "streamingNote": "※配信はありません",
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
-    }
+    },
+    "qualifiedPerformers": [
+      "にしだっくす",
+      "バイバイスプリット"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-12-11-1700-agari-stage",
@@ -4923,29 +4928,38 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "金銅ニッチ"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "ネネネ"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "高橋ごとき"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "金銅ニッチ"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ"
       }
     ],
     "ticket": {
@@ -4954,7 +4968,8 @@
       "purchaseNote": "※出演者からのチケット取り置き可能",
       "streamingNote": "※配信はございません",
       "saleInfo": "一般発売：2026年11月20日（金）10:00～"
-    }
+    },
+    "eventNotice": "※結果発表では最優秀者「金剛ニッチ」と記載されていますが、事前香盤およびM-1グランプリ公式のコンビ情報に基づき「金銅ニッチ」に修正して掲載しています。"
   },
   {
     "id": "2026-12-11-1830-audition-1st-east",
@@ -4997,7 +5012,11 @@
       "url": "https://ticket.fany.lol/event/detail/23168",
       "streamingNote": "※配信はありません",
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
-    }
+    },
+    "qualifiedPerformers": [
+      "ストロングブルジュニア"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-12-11-1930-agari-stage",
@@ -5204,29 +5223,38 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "サンライズ"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "ただならぬ刀"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "2人のトイボックス"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "サンライズ"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ"
       }
     ],
     "ticket": {
