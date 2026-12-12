@@ -3,6 +3,7 @@
 const {loadApp, readJSON} = require('./app.cjs');
 const {agariResults, baselineIds, resultFields} = require('./results-audit.cjs');
 const ids = new Set(baselineIds);
+const historicalGrandBattleIDs = new Set(require('../fixtures/2026-nov-dec-audition-path.json').decemberEventIds);
 const ranksById = new Map(require('../fixtures/2026-11-24-ranks.json').map(([day, time, winner, second, third]) =>
   [day + '-' + time.replace(':', '') + '-agari-stage', [[winner], [].concat(second), third]]));
 const schedule = {
@@ -13,7 +14,15 @@ const schedule = {
 function scenarioEvents(file = 'data/events.json') {
   const events = readJSON(file).filter(event => ids.has(event.id));
   for (const event of events) {
-    if (event.eventType === 'agari-stage') {
+    if (historicalGrandBattleIDs.has(event.id)) {
+      // Replay the pre-announcement state only for these four December slots.
+      // Retain the original ID, title, date, time, venue, ticket and other
+      // production fields; the historical checksums and scenario tests stay intact.
+      event.performers = [];
+      event.eventNotice = '公演枠のみ掲載。2ndステージからの進出者6組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。';
+      delete event.openTime;
+      delete event.endTime;
+    } else if (event.eventType === 'agari-stage') {
       const ranks = ranksById.get(event.id);
       event.stageResults = agariResults(ranks, ranks ? schedule : {});
     } else if (event.eventType === 'audition-1st-east' && event.date >= '2026-11-24') {
