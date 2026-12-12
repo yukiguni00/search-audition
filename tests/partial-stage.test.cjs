@@ -28,12 +28,18 @@ test('進出先の部分確定を出演者単位で検索・総数・追加合�
     app.set('favorite',name);
     app.run('saveFavorites([normalizeText(favorite)])');
     assertVMEqual(groups(later,{favoritesOnly:true}).flatMap(group => group.names),expected);
-    if (found.length) assert.equal(found[0].totalCount,2);
+    if (found.length) {
+      assert.equal(found[0].totalCount,2);
+      assert.match(app.context.buildPendingStageCardHTML(found[0], []), /検索条件に一致：1組（出演部未定：2組）/);
+    }
   }
   late.performers = ['乙','丁'];
   assert.equal(groups().length,0);
   delete source.qualifiedNextStageDate;
   assertVMEqual(groups()[0].names,['竹迫ゆうじ','乙','Ａ','丁']);
+  const undated = groups({nameQuery:'乙'})[0];
+  assert.match(app.context.buildPendingStageCardHTML(undated, []), /検索条件に一致：1組（進出者全4組）/);
+  assert.doesNotMatch(app.context.buildPendingStageCardHTML(undated, []), /出演部未定：/);
 });
 
 test('複数日の進出先は別日の検索でも掲載済みの組を未割当に戻さない', () => {

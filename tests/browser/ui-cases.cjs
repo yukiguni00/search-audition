@@ -705,7 +705,7 @@ for (const width of [1280,320]) {
       await openSearchURL(page,`${baseURL}/?noanalytics=1&month=10&unknown=drop#contact`);
       assert.equal(new URL(page.url()).hash,'#contact');
       assert.equal(new URL(page.url()).searchParams.get('unknown'),null);
-      assert.equal(await page.locator('script[src^="script.js?"]').getAttribute('src'),'script.js?v=20261212-partial-stage');
+      assert.equal(await page.locator('script[src^="script.js?"]').getAttribute('src'),'script.js?v=20261212-partial-stage-label');
       await page.locator('#day').selectOption('30');
       await page.locator('#nameQuery').fill(backupNames[0]);
       await page.waitForFunction(name=>new URL(location.href).searchParams.get('name')===name,backupNames[0]);
@@ -1064,7 +1064,7 @@ for(const width of [1280,390,375,320]) {
       assert.deepEqual(await assertVisibleCounts(page),{future:0,pending:1,past:0});
       const pending=page.locator('#results .pending-stage-card');
       assert.equal(await pending.locator('.lineup-overview-heading strong').textContent(),'6組');
-      assert.match(await pending.textContent(),/検索条件に一致：1組（進出者全6組）/);
+      assert.match(await pending.textContent(),/検索条件に一致：1組（出演部未定：6組）/);
       assert.equal(await pending.locator('.search-match .star').getAttribute('data-name'),'ZAZY');
       const star=pending.locator('.star');await star.focus();await page.keyboard.press('Enter');
       assert.equal(await star.getAttribute('aria-pressed'),'true');

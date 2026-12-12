@@ -1366,7 +1366,7 @@ function buildPendingStageCardHTML(group, favorites) {
         </div>
       ` : `<p class="pending-stage-note">${escapeHTML(pendingNote)}</p>`}
       <div class="performer-section">
-        ${group.totalCount > group.names.length ? `<p class="pending-stage-note">検索条件に一致：${group.names.length}組（進出者全${group.totalCount}組）</p>` : ""}
+        ${group.totalCount > group.names.length ? `<p class="pending-stage-note">検索条件に一致：${group.names.length}組（${lineupOverview ? `出演部未定：${group.totalCount}組` : `進出者全${group.totalCount}組`}）</p>` : ""}
         ${regularNames.length ? `
           <div class="card-section-label">${saraniQualification ? "出場権獲得者" : additionalNames.length ? `通常合格者 (${regularNames.length}組)` : "出演予定者"}</div>
           <div class="performers">${buildPerformerChipsHTML(regularNames, favorites)}</div>
