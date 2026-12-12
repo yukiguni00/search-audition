@@ -1385,3 +1385,35 @@ for(const width of [1280,390,375,320]){
     }finally{await context.close();}
   });
 }
+
+for(const width of [1280,390,375,320]) {
+  test(`12/12–13 グランドバトル本番 ${width}px: 確定4枠、6組・未割当カード解消・名前検索`,{timeout:60000},async()=>{
+    const {context,page,errors}=await openPage(width,'2026-12-12T03:00:00Z',{live:true});
+    try {
+      const expected=[
+        ['2026-12-12-1700-kiwami-grand-battle-east-1','16:45','19:00',['コロネケン','そいそ〜す']],
+        ['2026-12-12-2015-kiwami-grand-battle-east-2','20:00','22:15',['ジェーン']],
+        ['2026-12-13-1700-kiwami-grand-battle-east-3','16:45','19:00',['パピヨン']],
+        ['2026-12-13-2015-kiwami-grand-battle-east-4','20:00','22:15',['ZAZY','スーズ']],
+      ];
+      await page.locator('#eventType').selectOption('kiwami-grand-battle-east');
+      await page.locator('#month').selectOption('12');
+      assert.deepEqual(await assertVisibleCounts(page),{future:4,pending:0,past:0});
+      for(const [id,open,end,names] of expected) {
+        const card=page.locator('#results #event-'+id);
+        assert.deepEqual(await card.locator('.performer-section .star').evaluateAll(nodes=>nodes.map(n=>n.dataset.name)),names,id);
+        assert.equal(await card.locator('.event-detail-note').textContent(),'開場'+open+'｜終演'+end,id);
+      }
+      await page.locator('#nameQuery').fill('ZAZY');
+      await page.waitForFunction(()=>getCurrentFilters().nameQuery==='zazy'&&document.querySelectorAll('#results .result-card:not(.pending-stage-card)').length===1);
+      assert.deepEqual(await searchCardIDs(page),['event-2026-12-13-2015-kiwami-grand-battle-east-4']);
+      assert.equal(await page.locator('#results .pending-stage-card').count(),0);
+      await page.locator('#day').selectOption('12');
+      assert.equal(await page.locator('#results .result-card').count(),0);
+      await page.locator('#day').selectOption('13');
+      assert.deepEqual(await searchCardIDs(page),['event-2026-12-13-2015-kiwami-grand-battle-east-4']);
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+      assert.deepEqual(errors,[]);
+    }finally{await context.close();}
+  });
+}
