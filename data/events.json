@@ -20404,12 +20404,17 @@
     "timeMinutes": 1020,
     "venue": "渋谷よしもと漫才劇場",
     "lineupOrder": false,
-    "performers": [],
-    "eventNotice": "公演枠のみ掲載。2ndステージからの進出者6組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+    "performers": [
+      "コロネケン",
+      "そいそ〜す"
+    ],
+    "eventNotice": "※2ndステージからの進出者のみ掲載しています。劇場所属芸人は掲載対象外です。出演順は未確認です。",
     "ticket": {
       "url": "https://ticket.fany.lol/reception/71579/56356",
       "linkLabel": "FANYチケット"
-    }
+    },
+    "openTime": "16:45",
+    "endTime": "19:00"
   },
   {
     "id": "2026-12-12-2015-kiwami-grand-battle-east-2",
@@ -20422,12 +20427,16 @@
     "timeMinutes": 1215,
     "venue": "渋谷よしもと漫才劇場",
     "lineupOrder": false,
-    "performers": [],
-    "eventNotice": "公演枠のみ掲載。2ndステージからの進出者6組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+    "performers": [
+      "ジェーン"
+    ],
+    "eventNotice": "※2ndステージからの進出者のみ掲載しています。劇場所属芸人は掲載対象外です。出演順は未確認です。",
     "ticket": {
       "url": "https://ticket.fany.lol/reception/71579/56357",
       "linkLabel": "FANYチケット"
-    }
+    },
+    "openTime": "20:00",
+    "endTime": "22:15"
   },
   {
     "id": "2026-12-13-1700-kiwami-grand-battle-east-3",
@@ -20440,12 +20449,16 @@
     "timeMinutes": 1020,
     "venue": "渋谷よしもと漫才劇場",
     "lineupOrder": false,
-    "performers": [],
-    "eventNotice": "公演枠のみ掲載。2ndステージからの進出者6組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+    "performers": [
+      "パピヨン"
+    ],
+    "eventNotice": "※2ndステージからの進出者のみ掲載しています。劇場所属芸人は掲載対象外です。出演順は未確認です。",
     "ticket": {
       "url": "https://ticket.fany.lol/reception/71579/56358",
       "linkLabel": "FANYチケット"
-    }
+    },
+    "openTime": "16:45",
+    "endTime": "19:00"
   },
   {
     "id": "2026-12-13-2015-kiwami-grand-battle-east-4",
@@ -20458,12 +20471,17 @@
     "timeMinutes": 1215,
     "venue": "渋谷よしもと漫才劇場",
     "lineupOrder": false,
-    "performers": [],
-    "eventNotice": "公演枠のみ掲載。2ndステージからの進出者6組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+    "performers": [
+      "ZAZY",
+      "スーズ"
+    ],
+    "eventNotice": "※2ndステージからの進出者のみ掲載しています。劇場所属芸人は掲載対象外です。出演順は未確認です。",
     "ticket": {
       "url": "https://ticket.fany.lol/reception/71579/56359",
       "linkLabel": "FANYチケット"
-    }
+    },
+    "openTime": "20:00",
+    "endTime": "22:15"
   },
   {
     "id": "2026-12-14-1600-audition-1st-east",
