@@ -1137,8 +1137,9 @@ function getQualifiedPerformersHTML(ev, favorites) {
   return getStageResultsHTML(ev, favorites);
 }
 
-function hasPublishedStageDetails(result) {
-  if (!result || !result.nextEventType || !result.nextDate || !result.performers.length) return false;
+function getUnassignedStagePerformers(result) {
+  if (!result?.performers?.length) return [];
+  if (!result.nextEventType || !result.nextDate) return result.performers;
 
   const rangeStart = result.nextDate;
   const rangeEnd = result.nextDateEnd || result.nextDate;
@@ -1156,16 +1157,16 @@ function hasPublishedStageDetails(result) {
     });
   });
 
-  return result.performers.every((name) => published.has(normalizeText(name)));
+  return result.performers.filter((name) => !published.has(normalizeText(name)));
 }
 
-function filtersAllowPendingStageCard(filters, result) {
+function filtersAllowPendingStageCard(filters, result, unassigned = getUnassignedStagePerformers(result)) {
   if (!result || !result.nextEventType) return false;
 
   const pendingEndDate = result.nextDateEnd || result.nextDate || "";
   if (pendingEndDate && pendingEndDate < todayString()) return false;
 
-  if (hasPublishedStageDetails(result)) return false;
+  if (!unassigned.length) return false;
   if (filters.eventType !== "all" && filters.eventType !== result.nextEventType) return false;
 
   const hasDateTimeFilter =
@@ -1220,7 +1221,8 @@ function getPendingStageGroups(filters, options = {}) {
       if (result.status !== "advanced") return;
       if (!result.performers.length) return;
       if (!result.nextEventType) return;
-      if (!filtersAllowPendingStageCard(filters, result)) return;
+      const unassigned = getUnassignedStagePerformers(result);
+      if (!filtersAllowPendingStageCard(filters, result, unassigned)) return;
 
       const groupKey = [
         result.nextEventType || "",
@@ -1251,7 +1253,7 @@ function getPendingStageGroups(filters, options = {}) {
 
       const group = groups.get(groupKey);
       group.fromSecondStage = group.fromSecondStage && sourceEvent.eventType === "audition-2nd-east";
-      result.performers.forEach((name) => {
+      unassigned.forEach((name) => {
         const key = normalizeText(name);
 
         if (!key) return;
@@ -1364,7 +1366,7 @@ function buildPendingStageCardHTML(group, favorites) {
         </div>
       ` : `<p class="pending-stage-note">${escapeHTML(pendingNote)}</p>`}
       <div class="performer-section">
-        ${group.totalCount > group.names.length ? `<p class="pending-stage-note">検索条件に一致：${group.names.length}組（進出者全${group.totalCount}組）</p>` : ""}
+        ${group.totalCount > group.names.length ? `<p class="pending-stage-note">検索条件に一致：${group.names.length}組（${lineupOverview ? `出演部未定：${group.totalCount}組` : `進出者全${group.totalCount}組`}）</p>` : ""}
         ${regularNames.length ? `
           <div class="card-section-label">${saraniQualification ? "出場権獲得者" : additionalNames.length ? `通常合格者 (${regularNames.length}組)` : "出演予定者"}</div>
           <div class="performers">${buildPerformerChipsHTML(regularNames, favorites)}</div>

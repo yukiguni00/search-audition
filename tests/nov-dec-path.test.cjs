@@ -78,7 +78,7 @@ test('翔15組の次回は掲載済み11/6と一致。3組の所属を通常の�
     const result=e.stageResults[1];
     if(!result.performers.length)continue;
     assert.equal(result.nextDate,'2026-11-06');assert.equal(result.nextTime,'19:30');
-    assert.equal(a.context.hasPublishedStageDetails(result),true);
+    assertVMEqual(a.context.getUnassignedStagePerformers(result),[]);
   }
   for(const name of f.promoted){
     a.set('name',name);a.run('saveFavorites([normalizeText(name)])');

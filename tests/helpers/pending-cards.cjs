@@ -4,8 +4,8 @@ const aliases = new Map(require('../../data/performer-aliases.json').aliases.fla
   group.aliases.map(alias => [normalize(alias), normalize(group.currentName)])));
 const key = name => aliases.get(normalize(name)) ?? normalize(name);
 
-function expectedPendingIDs(events, today) {
-  const pending = new Set();
+function expectedPendingCards(events, today) {
+  const pending = new Map();
   for (const event of events) {
     const qualifiers = [event.qualifiedResult === 'none' ? [] : event.qualifiedPerformers, event.additionalQualifiedPerformers];
     const advances = event.stageResults ?? qualifiers.map(performers => ({
@@ -18,11 +18,16 @@ function expectedPendingIDs(events, today) {
       const assigned = new Set(events.filter(slot => nextDate && slot.eventType === nextEventType &&
         slot.date <= end && (slot.dateEnd || slot.date) >= nextDate).flatMap(slot =>
         [slot, ...(slot.sessions ?? [])].flatMap(part => (part.performers ?? []).map(key))));
-      if (!performers.every(name => assigned.has(key(name)))) {
-        pending.add(`event-pending-${nextEventType}-${nextDate || 'undecided'}-${end || 'undecided'}`);
+      const id = `event-pending-${nextEventType}-${nextDate || 'undecided'}-${end || 'undecided'}`;
+      for (const name of performers) {
+        const identity = key(name);
+        if (assigned.has(identity)) continue;
+        if (!pending.has(id)) pending.set(id, new Map());
+        const names = pending.get(id);
+        if (!names.has(identity)) names.set(identity, name);
       }
     }
   }
-  return [...pending].sort();
+  return pending;
 }
-module.exports = {expectedPendingIDs};
+module.exports = {expectedPendingCards};
