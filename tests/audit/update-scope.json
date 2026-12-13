@@ -1,0 +1,12 @@
+{
+  "base": "13a568158222ecdc992defe69cf4b769a312a187",
+  "events": {
+    "2026-12-10-1930-agari-stage": [
+      "stageResults"
+    ]
+  },
+  "auditEvents": [
+    "2026-12-10-1930-agari-stage"
+  ],
+  "auditSchedules": []
+}
