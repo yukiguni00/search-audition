@@ -1249,7 +1249,7 @@ for(const width of [1280,390,375,320]){
  assert.equal(await page.locator('#searchResultSummary').getAttribute('class'),'visually-hidden');assert.equal(await page.locator('#searchResultSummary').getAttribute('role'),'status');assert.equal(await page.locator('footer a[href="https://x.com/agaristage"]').count(),1);
  assert.equal(await page.locator('#siteNotice').isVisible(),true);
  assert.equal(await page.locator('#siteNoticeTrack span').count(),2,'流れる告知はシームレスループ用に同じ内容を2回描画');
- assert.equal((await page.locator('#siteNoticeTrack span').first().textContent()).replace(/\s+/g,' '),'🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です） ⚠️ 吉本のタレント検索サービスが一時停止中のためプロフィールリンクが飛べなくなっています');
+ assert.equal((await page.locator('#siteNoticeTrack span').first().textContent()).replace(/\s+/g,' '),'🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です） ⚠️ 吉本のタレント検索サービスのリニューアル後、一部のプロフィールリンクから情報を確認できない場合があります');
  await page.locator('#eventType').selectOption('agari-stage');await page.locator('#month').selectOption('11');await page.locator('#day').selectOption('2');await page.locator('#nameQuery').fill(' サンライズ ');
  await page.waitForFunction(()=>new URL(location.href).searchParams.get('name')===' サンライズ ');await page.locator('#archiveBody').waitFor({state:'visible'});
  const card=page.locator('#event-2026-11-02-1700-agari-stage');assert.equal(await card.locator('.event-mc .mc-name.search-match').count(),1);assert.equal(await card.locator('.event-mc .star').count(),0);
@@ -1335,7 +1335,7 @@ for(const width of [1280,390,375,320]){
     const {context,page,errors}=await openPage(width,'2026-11-17T03:00:00Z');
     try{
       assert.equal(winterFirst.length,33);
-      assert.equal((await page.locator('#siteNoticeTrack span').first().textContent()).trim(),'🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です）　⚠️ 吉本のタレント検索サービスが一時停止中のためプロフィールリンクが飛べなくなっています');
+      assert.equal((await page.locator('#siteNoticeTrack span').first().textContent()).trim(),'🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です）　⚠️ 吉本のタレント検索サービスのリニューアル後、一部のプロフィールリンクから情報を確認できない場合があります');
       await page.locator('#eventType').selectOption('audition-1st-east');
       await page.locator('#month').selectOption('11');
       await page.locator('#day').selectOption('30');
