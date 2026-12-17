@@ -1,13 +1,12 @@
 {
-  "base": "46474a501a1a5d999be3157c220530082b00ab6f",
+  "base": "ec38676b1b732c207c10225cd0bcf998ca6e1976",
   "events": {
-    "2026-12-16-1830-audition-1st-east": [
-      "qualifiedPerformers",
-      "qualifiedNextStageDate"
+    "2026-12-16-1930-agari-stage": [
+      "stageResults"
     ]
   },
   "auditEvents": [
-    "2026-12-16-1830-audition-1st-east"
+    "2026-12-16-1930-agari-stage"
   ],
   "auditSchedules": []
 }
