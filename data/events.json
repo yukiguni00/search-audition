@@ -23575,29 +23575,47 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "タナバタ"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "ミズドリ"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "kome"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "タナバタ"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ",
+        "nextDate": "2026-12-24",
+        "nextTime": "17:00",
+        "nextVenue": "歌舞伎町Sparkle",
+        "nextTicket": {
+          "url": "https://ticket.fany.lol/reception/74544/58986",
+          "linkLabel": "FANYチケット",
+          "saleInfo": "※FANY一般発売：12月18日(金)10:00〜12月23日(水)23:59",
+          "priceInfo": "前売自由席1,500円"
+        }
       }
     ],
     "ticket": {
@@ -24178,7 +24196,8 @@
       "りとるハーツ",
       "パンツ万博",
       "パウパッド",
-      "象美人"
+      "象美人",
+      "タナバタ"
     ],
     "ticket": {
       "url": "https://ticket.fany.lol/reception/74544/58986",
