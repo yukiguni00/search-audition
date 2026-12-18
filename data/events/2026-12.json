@@ -7928,29 +7928,47 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "パウパッド"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "ノコノコみさき"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "昆虫ズ"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "パウパッド"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ",
+        "nextDate": "2026-12-24",
+        "nextTime": "17:00",
+        "nextVenue": "歌舞伎町Sparkle",
+        "nextTicket": {
+          "url": "https://ticket.fany.lol/reception/74544/58986",
+          "linkLabel": "FANYチケット",
+          "saleInfo": "※FANY一般発売：12月18日(金)10:00〜12月23日(水)23:59",
+          "priceInfo": "前売自由席1,500円"
+        }
       }
     ],
     "ticket": {
@@ -8160,29 +8178,47 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "象美人"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "オトメタチ"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "蹴王"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "象美人"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ",
+        "nextDate": "2026-12-24",
+        "nextTime": "17:00",
+        "nextVenue": "歌舞伎町Sparkle",
+        "nextTicket": {
+          "url": "https://ticket.fany.lol/reception/74544/58986",
+          "linkLabel": "FANYチケット",
+          "saleInfo": "※FANY一般発売：12月18日(金)10:00〜12月23日(水)23:59",
+          "priceInfo": "前売自由席1,500円"
+        }
       }
     ],
     "ticket": {
@@ -8999,7 +9035,9 @@
       "マルティンス",
       "ヒッキー北風",
       "りとるハーツ",
-      "パンツ万博"
+      "パンツ万博",
+      "パウパッド",
+      "象美人"
     ],
     "ticket": {
       "url": "https://ticket.fany.lol/reception/74544/58986",
