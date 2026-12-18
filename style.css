@@ -431,11 +431,14 @@ a:focus-visible{outline:3px solid #1769aa;outline-offset:3px}
   text-decoration:none;
   white-space:nowrap;
 }
-.additional-qualified-legend{
-  margin-left:8px;
-  color:#667085;
-  font-size:.74rem;
-  font-weight:400;
+.performer:has(.additional-qualified-badge){
+  max-width:100%;
+  flex-wrap:wrap;
+}
+.performer:has(.additional-qualified-badge) .performer-name,
+.performer:has(.additional-qualified-badge) .performer-profile-link{
+  min-width:0;
+  overflow-wrap:anywhere;
 }
 
 

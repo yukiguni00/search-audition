@@ -346,7 +346,10 @@
       "キイロイゾウサン",
       "ツインタワー"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "XYZ"
+    ]
   },
   {
     "id": "2026-12-01-1930-agari-stage",
@@ -650,7 +653,10 @@
     "qualifiedPerformers": [
       "ことぶき"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "序盤に"
+    ]
   },
   {
     "id": "2026-12-02-1700-agari-stage",
@@ -1253,7 +1259,11 @@
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
     },
     "qualifiedPerformers": [],
-    "qualifiedResult": "none"
+    "qualifiedResult": "none",
+    "additionalQualifiedPerformers": [
+      "強い電気"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-12-03-1700-agari-stage",
@@ -1865,7 +1875,12 @@
     "qualifiedPerformers": [
       "また会えると思ったから"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "ブルーレディ",
+      "ダスティローデス",
+      "ブリタニカ"
+    ]
   },
   {
     "id": "2026-12-04-1700-agari-stage",
@@ -2163,7 +2178,11 @@
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
     },
     "qualifiedPerformers": [],
-    "qualifiedResult": "none"
+    "qualifiedResult": "none",
+    "additionalQualifiedPerformers": [
+      "奈落おとし"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-12-04-1930-agari-stage",
@@ -2768,7 +2787,11 @@
     "qualifiedPerformers": [
       "エルガジュラ"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "ライダーキック",
+      "マサムネ"
+    ]
   },
   {
     "id": "2026-12-07-1930-agari-stage",
@@ -3072,7 +3095,10 @@
     "qualifiedPerformers": [
       "磯本五段"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "逆転のモリモリ"
+    ]
   },
   {
     "id": "2026-12-08-1700-agari-stage",
@@ -3976,7 +4002,11 @@
       "ガチ銀河",
       "おもいで岬"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "オニクラサキ",
+      "モンド"
+    ]
   },
   {
     "id": "2026-12-09-1930-agari-stage",
@@ -4583,7 +4613,10 @@
       "ゴーヤゴー"
     ],
     "qualifiedNextStageDate": "2026-12-23",
-    "eventNotice": "※結果発表では合格者「りとるハーツ」とされていますが、事前香盤の出演者欄には記載がありません。"
+    "eventNotice": "※結果発表では合格者「りとるハーツ」とされていますが、事前香盤の出演者欄には記載がありません。",
+    "additionalQualifiedPerformers": [
+      "きっと君はくるさ"
+    ]
   },
   {
     "id": "2026-12-10-1930-agari-stage",
@@ -5881,7 +5914,10 @@
     "qualifiedPerformers": [
       "たまゆら学園"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "パピヨン"
+    ]
   },
   {
     "id": "2026-12-14-1930-agari-stage",
@@ -6183,7 +6219,11 @@
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
     },
     "qualifiedPerformers": [],
-    "qualifiedResult": "none"
+    "qualifiedResult": "none",
+    "additionalQualifiedPerformers": [
+      "はるかぜとともに"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-12-15-1700-agari-stage",
@@ -6781,7 +6821,10 @@
     "qualifiedPerformers": [
       "ボンベイ"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "日曜ボウリング"
+    ]
   },
   {
     "id": "2026-12-16-1700-agari-stage",
@@ -7680,7 +7723,11 @@
       "ザ・ギター",
       "ゾンビのアトリエ"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "ド根性建設",
+      "金銅ニッチ"
+    ]
   },
   {
     "id": "2026-12-17-1930-agari-stage",

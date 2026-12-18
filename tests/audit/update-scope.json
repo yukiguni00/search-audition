@@ -1,12 +1,79 @@
 {
-  "base": "99d53fa4b87d059ec70404fda0785927018fe3be",
+  "base": "5b09cef202b9c36fe5c54f5999701833ed32f171",
   "events": {
-    "2026-12-17-1830-audition-1st-east": [
-      "qualifiedPerformers",
+    "2026-11-24-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-11-25-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-11-26-1830-audition-1st-east": [
+      "additionalQualifiedPerformers",
       "qualifiedNextStageDate"
+    ],
+    "2026-11-30-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-01-1830-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-02-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-03-1600-audition-1st-east": [
+      "additionalQualifiedPerformers",
+      "qualifiedNextStageDate"
+    ],
+    "2026-12-04-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-04-1830-audition-1st-east": [
+      "additionalQualifiedPerformers",
+      "qualifiedNextStageDate"
+    ],
+    "2026-12-07-1830-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-08-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-09-1830-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-10-1830-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-14-1830-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-15-1600-audition-1st-east": [
+      "additionalQualifiedPerformers",
+      "qualifiedNextStageDate"
+    ],
+    "2026-12-16-1600-audition-1st-east": [
+      "additionalQualifiedPerformers"
+    ],
+    "2026-12-17-1830-audition-1st-east": [
+      "additionalQualifiedPerformers"
     ]
   },
   "auditEvents": [
+    "2026-11-24-1600-audition-1st-east",
+    "2026-11-25-1600-audition-1st-east",
+    "2026-11-26-1830-audition-1st-east",
+    "2026-11-30-1600-audition-1st-east",
+    "2026-12-01-1830-audition-1st-east",
+    "2026-12-02-1600-audition-1st-east",
+    "2026-12-03-1600-audition-1st-east",
+    "2026-12-04-1600-audition-1st-east",
+    "2026-12-04-1830-audition-1st-east",
+    "2026-12-07-1830-audition-1st-east",
+    "2026-12-08-1600-audition-1st-east",
+    "2026-12-09-1830-audition-1st-east",
+    "2026-12-10-1830-audition-1st-east",
+    "2026-12-14-1830-audition-1st-east",
+    "2026-12-15-1600-audition-1st-east",
+    "2026-12-16-1600-audition-1st-east",
     "2026-12-17-1830-audition-1st-east"
   ],
   "auditSchedules": []

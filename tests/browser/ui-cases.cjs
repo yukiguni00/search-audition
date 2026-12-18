@@ -872,6 +872,26 @@ for (const width of [1280,390,375,320]) {
           }
         }
       }
+      // Use the independent announcements, not the production badge implementation, as the oracle.
+      const additionalByDate = new Map();
+      for (const [id, entry] of Object.entries(readJSON('tests/audit/announcements.json').events)) {
+        if (!entry.additionalQualifiedPerformers?.length) continue;
+        const section = page.locator(`#event-${id} .is-additional-qualified`);
+        assert.match(await section.locator('.card-section-label').textContent(), /^追加合格 \(/);
+        const names = additionalByDate.get(entry.qualifiedNextStageDate) ?? [];
+        additionalByDate.set(entry.qualifiedNextStageDate, names.concat(entry.additionalQualifiedPerformers));
+      }
+      for (const [date, expected] of additionalByDate) {
+        const pending = page.locator(`#event-pending-audition-2nd-east-${date}-${date}`);
+        const chips = await pending.locator('.performer').evaluateAll(nodes => nodes.map(n => ({
+          name: n.querySelector('.star').dataset.name, badge: n.querySelector('.additional-qualified-badge')?.textContent,
+        })));
+        for (const {name, badge} of chips) assert.equal(badge, expected.includes(name) ? '追加合格' : undefined, name);
+        assert.equal(await pending.locator('.additional-qualified-badge').count(), chips.filter(c => expected.includes(c.name)).length);
+        const clipped = await pending.locator('.performer, .additional-qualified-badge').evaluateAll(nodes =>
+          nodes.filter(el => el.scrollWidth > el.clientWidth + 1).map(el => el.textContent));
+        assert.deepEqual(clipped, []);
+      }
       assert.deepEqual(errors, []);
     } finally { await context.close(); }
   });
