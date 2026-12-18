@@ -985,7 +985,7 @@ function buildPerformerChipsHTML(names, favorites, additionalQualifiedKeys = new
     const isFavorite = favorites.includes(normalizedName);
     const nameHTML = getPerformerNameHTML(name);
     const additionalBadge = additionalQualifiedKeys.has(normalizedName)
-      ? '<abbr class="additional-qualified-badge" title="追加合格者">追加</abbr>'
+      ? '<span class="additional-qualified-badge">追加合格</span>'
       : "";
 
     return `
@@ -1070,7 +1070,7 @@ function getStageResults(ev) {
 
     results.push({
       status: "advanced",
-      label: nextDate ? `追加合格者 (${nextDate}出演予定)` : "追加合格者 (日程未定)",
+      label: nextDate ? `追加合格 (${nextDate}出演予定)` : "追加合格 (日程未定)",
       nextEventType: "audition-2nd-east",
       nextEventTitle: "オーディション2ndステージ EAST",
       nextDate: ev.qualifiedNextStageDate || "",
@@ -1373,8 +1373,8 @@ function buildPendingStageCardHTML(group, favorites) {
         ` : ""}
         ${additionalNames.length ? `
           <div class="pending-additional-qualified">
-            <div class="card-section-label">追加合格者 (${additionalNames.length}組)</div>
-            <div class="performers">${buildPerformerChipsHTML(additionalNames, favorites)}</div>
+            <div class="card-section-label">追加合格 (${additionalNames.length}組)</div>
+            <div class="performers">${buildPerformerChipsHTML(additionalNames, favorites, additionalKeys)}</div>
           </div>
         ` : ""}
       </div>
@@ -1668,9 +1668,6 @@ function buildEventCardHTML(ev, targetId, favorites) {
   }).join("") : buildPerformerChipsHTML(
     ev.performers, favorites, additionalQualifiedKeys
   );
-  const hasAdditionalQualifiedPerformers =
-    ev.eventType === "audition-2nd-east" &&
-    (ev.performers || []).some((name) => additionalQualifiedKeys.has(normalizeText(name)));
   const stageResults = getStageResultsHTML(ev, favorites);
   const eventDetails = getEventDetailHTML(ev, targetId);
   const sessionDetails = buildEventSessionsHTML(ev, targetId, favorites);
@@ -1690,9 +1687,7 @@ function buildEventCardHTML(ev, targetId, favorites) {
   const performerSection = (performers || ev.mc)
     ? `
       <div class="performer-section ${stageResults ? "has-qualified" : ""}">
-        <div class="card-section-label">${escapeHTML(performerLabel)}${isLineupOrderedEvent(ev) ? ' <span class="lineup-order-note">※香盤順</span>' : ""}${hasAdditionalQualifiedPerformers
-          ? '<span class="additional-qualified-legend">「追加」は追加合格者</span>'
-          : ""}</div>
+        <div class="card-section-label">${escapeHTML(performerLabel)}${isLineupOrderedEvent(ev) ? ' <span class="lineup-order-note">※香盤順</span>' : ""}</div>
         ${buildMCHTML(ev)}
         ${ev.lineup ? performers : `<div class="performers">${performers}</div>`}
       </div>

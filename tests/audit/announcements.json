@@ -425,7 +425,10 @@
       "qualifiedPerformers": [
         "サクラダ前線"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "山下野村"
+      ]
     },
     "2026-11-24-1700-agari-stage": {
       "ranks": [
@@ -463,7 +466,10 @@
       "qualifiedPerformers": [
         "ミイラボックス"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "パチューカ"
+      ]
     },
     "2026-11-25-1830-audition-1st-east": {
       "qualifiedPerformers": [
@@ -481,7 +487,11 @@
     },
     "2026-11-26-1830-audition-1st-east": {
       "qualifiedPerformers": [],
-      "qualifiedResult": "none"
+      "qualifiedResult": "none",
+      "additionalQualifiedPerformers": [
+        "私と〇〇の関係"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
     },
     "2026-11-27-1700-sarani-agari-stage": {
       "show": {
@@ -563,7 +573,10 @@
       "qualifiedPerformers": [
         "キャツミ"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "おとうふ"
+      ]
     },
     "2026-12-01-1600-audition-1st-east": {
       "qualifiedPerformers": [
@@ -590,7 +603,10 @@
         "キイロイゾウサン",
         "ツインタワー"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "XYZ"
+      ]
     },
     "2026-12-01-1930-agari-stage": {
       "ranks": [
@@ -610,7 +626,10 @@
       "qualifiedPerformers": [
         "ことぶき"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "序盤に"
+      ]
     },
     "2026-12-02-1700-agari-stage": {
       "ranks": [
@@ -650,7 +669,11 @@
     },
     "2026-12-03-1600-audition-1st-east": {
       "qualifiedPerformers": [],
-      "qualifiedResult": "none"
+      "qualifiedResult": "none",
+      "additionalQualifiedPerformers": [
+        "強い電気"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
     },
     "2026-12-03-1830-audition-1st-east": {
       "qualifiedPerformers": [
@@ -692,11 +715,20 @@
       "qualifiedPerformers": [
         "また会えると思ったから"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "ブルーレディ",
+        "ダスティローデス",
+        "ブリタニカ"
+      ]
     },
     "2026-12-04-1830-audition-1st-east": {
       "qualifiedPerformers": [],
-      "qualifiedResult": "none"
+      "qualifiedResult": "none",
+      "additionalQualifiedPerformers": [
+        "奈落おとし"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
     },
     "2026-12-04-1700-agari-stage": {
       "ranks": [
@@ -737,7 +769,11 @@
       "qualifiedPerformers": [
         "エルガジュラ"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "ライダーキック",
+        "マサムネ"
+      ]
     },
     "2026-12-07-1700-agari-stage": {
       "ranks": [
@@ -776,7 +812,10 @@
       "qualifiedPerformers": [
         "磯本五段"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "逆転のモリモリ"
+      ]
     },
     "2026-12-07-1930-agari-stage": {
       "ranks": [
@@ -873,7 +912,11 @@
         "ガチ銀河",
         "おもいで岬"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "オニクラサキ",
+        "モンド"
+      ]
     },
     "2026-12-09-1930-agari-stage": {
       "show": {
@@ -915,7 +958,10 @@
         "りとるハーツ",
         "ゴーヤゴー"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "きっと君はくるさ"
+      ]
     },
     "2026-12-23-1330-audition-2nd-east-1": {
       "show": {
@@ -1121,11 +1167,18 @@
       "qualifiedPerformers": [
         "たまゆら学園"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "パピヨン"
+      ]
     },
     "2026-12-15-1600-audition-1st-east": {
       "qualifiedPerformers": [],
-      "qualifiedResult": "none"
+      "qualifiedResult": "none",
+      "additionalQualifiedPerformers": [
+        "はるかぜとともに"
+      ],
+      "qualifiedNextStageDate": "2026-12-23"
     },
     "2026-12-15-1830-audition-1st-east": {
       "qualifiedPerformers": [
@@ -1180,7 +1233,10 @@
       "qualifiedPerformers": [
         "ボンベイ"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "日曜ボウリング"
+      ]
     },
     "2026-12-16-1700-agari-stage": {
       "ranks": [
@@ -1288,7 +1344,11 @@
         "ザ・ギター",
         "ゾンビのアトリエ"
       ],
-      "qualifiedNextStageDate": "2026-12-23"
+      "qualifiedNextStageDate": "2026-12-23",
+      "additionalQualifiedPerformers": [
+        "ド根性建設",
+        "金銅ニッチ"
+      ]
     }
   }
 }

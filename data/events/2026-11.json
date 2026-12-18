@@ -6810,7 +6810,10 @@
     "qualifiedPerformers": [
       "サクラダ前線"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "山下野村"
+    ]
   },
   {
     "id": "2026-11-24-1700-agari-stage",
@@ -7383,7 +7386,10 @@
     "qualifiedPerformers": [
       "ミイラボックス"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "パチューカ"
+    ]
   },
   {
     "id": "2026-11-25-1830-audition-1st-east",
@@ -7530,7 +7536,11 @@
       "saleInfo": "※ FANY一般販売：11月18日(水) 10:00〜"
     },
     "qualifiedPerformers": [],
-    "qualifiedResult": "none"
+    "qualifiedResult": "none",
+    "additionalQualifiedPerformers": [
+      "私と〇〇の関係"
+    ],
+    "qualifiedNextStageDate": "2026-12-23"
   },
   {
     "id": "2026-11-27-1700-sarani-agari-stage",
@@ -7658,6 +7668,9 @@
     "qualifiedPerformers": [
       "キャツミ"
     ],
-    "qualifiedNextStageDate": "2026-12-23"
+    "qualifiedNextStageDate": "2026-12-23",
+    "additionalQualifiedPerformers": [
+      "おとうふ"
+    ]
   }
 ]

@@ -62,7 +62,7 @@ test('会場短縮名と未設定時の正式名はカードで表示、お気�
     assert.ok(a.element('favoriteSchedule').innerHTML.includes(ev.title));
   }
 });
-test('10/30の70チップを個別確認: 追加17だけに「追加」、通常53はなし', () => {
+test('10/30の70チップを個別確認: 追加17だけに「追加合格」、通常53はなし', () => {
   const a = loadApp();
   let badges = 0;
   const additional = new Set(all.filter(e => e.qualifiedNextStageDate === '2026-10-30').flatMap(e => e.additionalQualifiedPerformers || []).map(a.context.normalizeText));
@@ -71,7 +71,7 @@ test('10/30の70チップを個別確認: 追加17だけに「追加」、通常
     const keys = a.run('getAdditionalQualifiedKeysForSecondStage(ev)');
     for (const name of ev.performers) {
       const html = a.context.buildPerformerChipsHTML([name], [], keys);
-      const present = html.includes('class="additional-qualified-badge" title="追加合格者">追加</abbr>');
+      const present = html.includes('class="additional-qualified-badge">追加合格</span>');
       assert.equal(present, additional.has(a.context.normalizeText(name)), name);
       badges += Number(present);
     }

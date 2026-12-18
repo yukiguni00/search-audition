@@ -326,7 +326,7 @@ for (const width of [1280,390,375,320]) {
   test(`バックアップ操作領域 ${width}px: 移動前後・閉じるボタンは縦横44px以上、CSSバージョン・下線を確認`, {timeout:30000}, async () => {
     const {context, page, errors} = await openPage(width);
     try {
-      assert.equal(await page.locator('link[rel="stylesheet"]').getAttribute('href'), 'style.css?v=20261119-orange-highlight');
+      assert.equal(await page.locator('link[rel="stylesheet"]').getAttribute('href'), 'style.css?v=20261218-additional-qualified');
       const metrics = [];
       const checkLink = async locator => {
         const style = await locator.evaluate(el => {
@@ -705,7 +705,7 @@ for (const width of [1280,320]) {
       await openSearchURL(page,`${baseURL}/?noanalytics=1&month=10&unknown=drop#contact`);
       assert.equal(new URL(page.url()).hash,'#contact');
       assert.equal(new URL(page.url()).searchParams.get('unknown'),null);
-      assert.equal(await page.locator('script[src^="script.js?"]').getAttribute('src'),'script.js?v=20261212-partial-stage-label');
+      assert.equal(await page.locator('script[src^="script.js?"]').getAttribute('src'),'script.js?v=20261218-additional-qualified');
       await page.locator('#day').selectOption('30');
       await page.locator('#nameQuery').fill(backupNames[0]);
       await page.waitForFunction(name=>new URL(location.href).searchParams.get('name')===name,backupNames[0]);
@@ -871,6 +871,26 @@ for (const width of [1280,390,375,320]) {
             assert.equal(await groups.first().locator('.qualified-none').textContent(), '該当者なし', id);
           }
         }
+      }
+      // Use the independent announcements, not the production badge implementation, as the oracle.
+      const additionalByDate = new Map();
+      for (const [id, entry] of Object.entries(readJSON('tests/audit/announcements.json').events)) {
+        if (!entry.additionalQualifiedPerformers?.length) continue;
+        const section = page.locator(`#event-${id} .is-additional-qualified`);
+        assert.match(await section.locator('.card-section-label').textContent(), /^追加合格 \(/);
+        const names = additionalByDate.get(entry.qualifiedNextStageDate) ?? [];
+        additionalByDate.set(entry.qualifiedNextStageDate, names.concat(entry.additionalQualifiedPerformers));
+      }
+      for (const [date, expected] of additionalByDate) {
+        const pending = page.locator(`#event-pending-audition-2nd-east-${date}-${date}`);
+        const chips = await pending.locator('.performer').evaluateAll(nodes => nodes.map(n => ({
+          name: n.querySelector('.star').dataset.name, badge: n.querySelector('.additional-qualified-badge')?.textContent,
+        })));
+        for (const {name, badge} of chips) assert.equal(badge, expected.includes(name) ? '追加合格' : undefined, name);
+        assert.equal(await pending.locator('.additional-qualified-badge').count(), chips.filter(c => expected.includes(c.name)).length);
+        const clipped = await pending.locator('.performer, .additional-qualified-badge').evaluateAll(nodes =>
+          nodes.filter(el => el.scrollWidth > el.clientWidth + 1).map(el => el.textContent));
+        assert.deepEqual(clipped, []);
       }
       assert.deepEqual(errors, []);
     } finally { await context.close(); }

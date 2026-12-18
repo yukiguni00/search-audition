@@ -21,8 +21,14 @@ test('進出先の部分確定を出演者単位で検索・総数・追加合�
   assertVMEqual(remaining.names,['乙','丁']);
   assertVMEqual(remaining.additionalQualifiedNames,['丁']);
   assert.equal(remaining.totalCount,2);
+  const pendingHTML = app.context.buildPendingStageCardHTML(remaining, []);
+  assert.match(pendingHTML, /追加合格 \(1組\)/);
+  assert.equal((pendingHTML.match(/class="additional-qualified-badge">追加合格</g) || []).length, 1);
+  const confirmedHTML = app.context.buildEventCardHTML(first, 'results', []);
+  assert.equal((confirmedHTML.match(/class="additional-qualified-badge">追加合格</g) || []).length, 1);
+  assert.doesNotMatch(pendingHTML + confirmedHTML, /追加合格者/);
   const later = {month:'3',day:'12',hour:'19'};
-  for (const [name,expected] of [['竹迫ゆうじ',[]],['乙',['乙']]]) {
+  for (const [name,expected] of [['竹迫ゆうじ',[]],['乙',['乙']],['丁',['丁']]]) {
     const found = groups({...later,nameQuery:name});
     assertVMEqual(found.flatMap(group => group.names),expected);
     app.set('favorite',name);
