@@ -1,10 +1,7 @@
 {
-  "base": "dc2ce0f6b797ad943172dada053b124ba23e461d",
+  "base": "a0b382e4d1844be21677cd8cecf820c7f513050c",
   "events": {
-    "2026-12-17-1930-agari-stage": [
-      "stageResults"
-    ],
-    "2026-12-18-1700-agari-stage": [
+    "2026-12-18-1930-agari-stage": [
       "stageResults"
     ],
     "2026-12-24-1700-sarani-agari-stage": [
@@ -12,8 +9,7 @@
     ]
   },
   "auditEvents": [
-    "2026-12-17-1930-agari-stage",
-    "2026-12-18-1700-agari-stage",
+    "2026-12-18-1930-agari-stage",
     "2026-12-24-1700-sarani-agari-stage"
   ],
   "auditSchedules": []
