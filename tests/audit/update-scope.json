@@ -1,23 +1,14 @@
 {
-  "base": "13a14f04a53c7418a0d6fc9897f417fcc2652cfa",
+  "base": "ae6ff52cca4894ce24ff15ede180d7b4e1639fd2",
   "events": {
     "2026-12-23-1330-audition-2nd-east-1": [
-      "performers",
-      "lineup",
-      "lineupOrder",
-      "eventNotice"
+      "lineup"
     ],
     "2026-12-23-1630-audition-2nd-east-2": [
-      "performers",
-      "lineup",
-      "lineupOrder",
-      "eventNotice"
+      "lineup"
     ],
     "2026-12-23-1930-audition-2nd-east-3": [
-      "performers",
-      "lineup",
-      "lineupOrder",
-      "eventNotice"
+      "lineup"
     ]
   },
   "auditEvents": [
