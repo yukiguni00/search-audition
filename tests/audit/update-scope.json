@@ -1,20 +1,20 @@
 {
-  "base": "ae6ff52cca4894ce24ff15ede180d7b4e1639fd2",
+  "base": "cb4390c4ecf9ec7ddca6f0de6bd6908a4e336f79",
   "events": {
-    "2026-12-23-1330-audition-2nd-east-1": [
-      "lineup"
+    "2026-12-21-1700-agari-stage": [
+      "stageResults"
     ],
-    "2026-12-23-1630-audition-2nd-east-2": [
-      "lineup"
+    "2026-12-21-1930-agari-stage": [
+      "stageResults"
     ],
-    "2026-12-23-1930-audition-2nd-east-3": [
-      "lineup"
+    "2026-12-24-1700-sarani-agari-stage": [
+      "performers"
     ]
   },
   "auditEvents": [
-    "2026-12-23-1330-audition-2nd-east-1",
-    "2026-12-23-1630-audition-2nd-east-2",
-    "2026-12-23-1930-audition-2nd-east-3"
+    "2026-12-21-1700-agari-stage",
+    "2026-12-21-1930-agari-stage",
+    "2026-12-24-1700-sarani-agari-stage"
   ],
   "auditSchedules": []
 }

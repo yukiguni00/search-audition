@@ -8684,29 +8684,47 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "強い電気"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "デジタルバッハ"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "キイロイゾウサン"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "強い電気"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ",
+        "nextDate": "2026-12-24",
+        "nextTime": "17:00",
+        "nextVenue": "歌舞伎町Sparkle",
+        "nextTicket": {
+          "url": "https://ticket.fany.lol/reception/74544/58986",
+          "linkLabel": "FANYチケット",
+          "saleInfo": "※FANY一般発売：12月18日(金)10:00〜12月23日(水)23:59",
+          "priceInfo": "前売自由席1,500円"
+        }
       }
     ],
     "ticket": {
@@ -8916,29 +8934,47 @@
     "excludedSlots": [],
     "stageResults": [
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "フクロクジュ"
+        ],
         "label": "最優秀者"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "クリアノート"
+        ],
         "label": "2位"
       },
       {
-        "status": "pending",
+        "status": "ranked",
         "displayStyle": "qualified",
-        "performers": [],
+        "performers": [
+          "でっかい！くぼた"
+        ],
         "label": "3位"
       },
       {
-        "status": "pending",
+        "status": "advanced",
         "displayStyle": "next-stage",
-        "performers": [],
+        "performers": [
+          "フクロクジュ"
+        ],
         "nextEventType": "sarani-agari-stage",
-        "label": "サラに！への進出"
+        "label": "サラに！アガり！ステージ出場権",
+        "nextEventTitle": "サラに！アガり！ステージ",
+        "nextDate": "2026-12-24",
+        "nextTime": "17:00",
+        "nextVenue": "歌舞伎町Sparkle",
+        "nextTicket": {
+          "url": "https://ticket.fany.lol/reception/74544/58986",
+          "linkLabel": "FANYチケット",
+          "saleInfo": "※FANY一般発売：12月18日(金)10:00〜12月23日(水)23:59",
+          "priceInfo": "前売自由席1,500円"
+        }
       }
     ],
     "ticket": {
@@ -9126,7 +9162,9 @@
       "パンツ万博",
       "パウパッド",
       "象美人",
-      "タナバタ"
+      "タナバタ",
+      "強い電気",
+      "フクロクジュ"
     ],
     "ticket": {
       "url": "https://ticket.fany.lol/reception/74544/58986",
