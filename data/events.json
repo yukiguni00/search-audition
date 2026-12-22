@@ -24315,6 +24315,1995 @@
     }
   },
   {
+    "id": "2027-01-04-1700-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-04",
+    "month": 1,
+    "day": 4,
+    "time": "17:00",
+    "timeMinutes": 1020,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "国産み",
+    "lineupOrder": true,
+    "performers": [
+      "キューブリック",
+      "ラデンバコ",
+      "くろざとう",
+      "ユンクフラワー",
+      "灯リンド",
+      "ぶるうすん",
+      "チョコバナナ",
+      "キゲンゼン",
+      "テンソーマ",
+      "キカシ",
+      "ハハカタノハハ",
+      "アダン",
+      "やふつばき",
+      "からくり電球",
+      "柴犬ユッキーちゃん。",
+      "アカウオ南蛮",
+      "すぎむら",
+      "キャンディハウス",
+      "ヤマカワサキザキ",
+      "義理人形",
+      "笠川拓夢",
+      "よし乃",
+      "ダイアゴナル",
+      "ぐりんさむ",
+      "ヤングマロン"
+    ],
+    "lineup": [
+      {
+        "name": "キューブリック",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "ラデンバコ",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "くろざとう",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "ユンクフラワー",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "灯リンド",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "ぶるうすん",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "チョコバナナ",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "キゲンゼン",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "テンソーマ",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "キカシ",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "ハハカタノハハ",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "アダン",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "やふつばき",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "からくり電球",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "柴犬ユッキーちゃん。",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "アカウオ南蛮",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "すぎむら",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "キャンディハウス",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "ヤマカワサキザキ",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "義理人形",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "笠川拓夢",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "よし乃",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "ダイアゴナル",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "ぐりんさむ",
+        "order": 24,
+        "block": 3
+      },
+      {
+        "name": "ヤングマロン",
+        "order": 25,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-04-1930-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-04",
+    "month": 1,
+    "day": 4,
+    "time": "19:30",
+    "timeMinutes": 1170,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "ハハカタノハハ",
+    "lineupOrder": true,
+    "performers": [
+      "五輪",
+      "ぼくらサード",
+      "650",
+      "安座間あざお",
+      "ジャガーマンズ",
+      "国産み",
+      "アイアン青山",
+      "テクノカンフー",
+      "チョコレート・スターフィッシュ",
+      "ガーリックボーイ木村",
+      "健康応援オーケストラ",
+      "俺はあこーが大嫌い",
+      "山下博士",
+      "メッシュタイプ",
+      "模試",
+      "ティラガルド",
+      "しゃがむ",
+      "ハタノハタ",
+      "ヤギ怪獣",
+      "樋口ユーブラ",
+      "カニだより",
+      "超巨大",
+      "ヒッキー北風",
+      "公武二元支配"
+    ],
+    "lineup": [
+      {
+        "name": "五輪",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "ぼくらサード",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "650",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "安座間あざお",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "ジャガーマンズ",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "国産み",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "アイアン青山",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "テクノカンフー",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "チョコレート・スターフィッシュ",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "ガーリックボーイ木村",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "健康応援オーケストラ",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "俺はあこーが大嫌い",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "山下博士",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "メッシュタイプ",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "模試",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "ティラガルド",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "しゃがむ",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "ハタノハタ",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "ヤギ怪獣",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "樋口ユーブラ",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "カニだより",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "超巨大",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "ヒッキー北風",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "公武二元支配",
+        "order": 24,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-05-1700-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-05",
+    "month": 1,
+    "day": 5,
+    "time": "17:00",
+    "timeMinutes": 1020,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "坊主ボーイズ",
+    "lineupOrder": true,
+    "performers": [
+      "月金",
+      "海南",
+      "アオタケ",
+      "金銅ニッチ",
+      "リビングベッドダイニング",
+      "キイロイゾウサン",
+      "少女B",
+      "ケケ系",
+      "逆転のモリモリ",
+      "ワンルーム",
+      "それありき",
+      "ドゥダダ",
+      "藤木良行",
+      "ぐりどる",
+      "茶飯事",
+      "あせらせ",
+      "どうでもいいゲンジロウ",
+      "下町レントゲン",
+      "ギリギリ",
+      "竹永よしたか",
+      "とうもろこし専門病院",
+      "ともはる",
+      "クロキリ",
+      "バイバイスプリット",
+      "ラベンダードラゴン"
+    ],
+    "lineup": [
+      {
+        "name": "月金",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "海南",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "アオタケ",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "金銅ニッチ",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "リビングベッドダイニング",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "キイロイゾウサン",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "少女B",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "ケケ系",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "逆転のモリモリ",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "ワンルーム",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "それありき",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "ドゥダダ",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "藤木良行",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "ぐりどる",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "茶飯事",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "あせらせ",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "どうでもいいゲンジロウ",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "下町レントゲン",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "ギリギリ",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "竹永よしたか",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "とうもろこし専門病院",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "ともはる",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "クロキリ",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "バイバイスプリット",
+        "order": 24,
+        "block": 3
+      },
+      {
+        "name": "ラベンダードラゴン",
+        "order": 25,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-05-1930-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-05",
+    "month": 1,
+    "day": 5,
+    "time": "19:30",
+    "timeMinutes": 1170,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "アオタケ",
+    "lineupOrder": true,
+    "performers": [
+      "ボレー",
+      "アイブレーダー",
+      "坊主ボーイズ",
+      "夜明けのヴィーナス",
+      "ポリー",
+      "才門",
+      "狂い咲きサンダーロード",
+      "煩悩楽堂",
+      "佐竹大地",
+      "ロケットダイアリー",
+      "中村祥司",
+      "三枚目",
+      "天神モンキー",
+      "ライトテイスト",
+      "安田えがお",
+      "捨てがたき人々",
+      "マイケル・ベイトマン",
+      "ボレロ",
+      "キラキラ丼",
+      "ナツメグ",
+      "たまゆら学園",
+      "シシュウ",
+      "まぼろし組",
+      "上げ膳据え膳"
+    ],
+    "lineup": [
+      {
+        "name": "ボレー",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "アイブレーダー",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "坊主ボーイズ",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "夜明けのヴィーナス",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "ポリー",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "才門",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "狂い咲きサンダーロード",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "煩悩楽堂",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "佐竹大地",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "ロケットダイアリー",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "中村祥司",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "三枚目",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "天神モンキー",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "ライトテイスト",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "安田えがお",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "捨てがたき人々",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "マイケル・ベイトマン",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "ボレロ",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "キラキラ丼",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "ナツメグ",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "たまゆら学園",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "シシュウ",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "まぼろし組",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "上げ膳据え膳",
+        "order": 24,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-06-1700-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-06",
+    "month": 1,
+    "day": 6,
+    "time": "17:00",
+    "timeMinutes": 1020,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "iぷらす",
+    "lineupOrder": true,
+    "performers": [
+      "レイメイ",
+      "佐々木陽介",
+      "なな十万",
+      "ガシヒ",
+      "藤井木戸",
+      "宴",
+      "業火",
+      "ティッシュ鈴木",
+      "ニャンニャンスープレックス",
+      "サソリオレンジ",
+      "クロフォード",
+      "沼津",
+      "愛のままに",
+      "亜麻色",
+      "かなとガッパイ",
+      "顔面蒼白こぞう",
+      "レディバード",
+      "内弁士ごくう",
+      "こうそくどろん",
+      "York Sr.(ヨークシニア)",
+      "かびん",
+      "ゲシュタルト伊藤",
+      "100年の境界線",
+      "とものかつみ(芸人)",
+      "下町ミリオン"
+    ],
+    "lineup": [
+      {
+        "name": "レイメイ",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "佐々木陽介",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "なな十万",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "ガシヒ",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "藤井木戸",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "宴",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "業火",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "ティッシュ鈴木",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "ニャンニャンスープレックス",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "サソリオレンジ",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "クロフォード",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "沼津",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "愛のままに",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "亜麻色",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "かなとガッパイ",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "顔面蒼白こぞう",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "レディバード",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "内弁士ごくう",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "こうそくどろん",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "York Sr.(ヨークシニア)",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "かびん",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "ゲシュタルト伊藤",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "100年の境界線",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "とものかつみ(芸人)",
+        "order": 24,
+        "block": 3
+      },
+      {
+        "name": "下町ミリオン",
+        "order": 25,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-06-1930-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-06",
+    "month": 1,
+    "day": 6,
+    "time": "19:30",
+    "timeMinutes": 1170,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "業火",
+    "lineupOrder": true,
+    "performers": [
+      "スクランブル",
+      "ガチ銀河",
+      "ちゅうりん",
+      "ミニチュアエリート",
+      "秋麗",
+      "まえだかっこかり",
+      "タルミ座",
+      "金剛力士",
+      "手作りサファイア",
+      "私の最終兵器",
+      "ミチコ",
+      "木製フリーマン",
+      "麦わら",
+      "野球とサッカー",
+      "疾風ミモザ",
+      "都々逸",
+      "午後2時の砂漠",
+      "菊重直希",
+      "はくみょう",
+      "スパイシー坊や",
+      "チューリップ",
+      "赤松圭",
+      "iぷらす",
+      "ショウジ"
+    ],
+    "lineup": [
+      {
+        "name": "スクランブル",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "ガチ銀河",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "ちゅうりん",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "ミニチュアエリート",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "秋麗",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "まえだかっこかり",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "タルミ座",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "金剛力士",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "手作りサファイア",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "私の最終兵器",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "ミチコ",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "木製フリーマン",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "麦わら",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "野球とサッカー",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "疾風ミモザ",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "都々逸",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "午後2時の砂漠",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "菊重直希",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "はくみょう",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "スパイシー坊や",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "チューリップ",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "赤松圭",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "iぷらす",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "ショウジ",
+        "order": 24,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-07-1700-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-07",
+    "month": 1,
+    "day": 7,
+    "time": "17:00",
+    "timeMinutes": 1020,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "マシン語感",
+    "lineupOrder": true,
+    "performers": [
+      "スーパーロバ",
+      "カー・ショー",
+      "パリストンズ",
+      "佐野もつに",
+      "JAM",
+      "ぐれウェザ～",
+      "トーキョーマッド",
+      "スーパートマト",
+      "オリオンハート",
+      "S字クランク",
+      "奈落おとし",
+      "カルボアナ",
+      "カレー記念日",
+      "TOP GOLD",
+      "グライシンガー",
+      "甘寧",
+      "かに当番",
+      "KT",
+      "ギュウニュウ",
+      "オニクラサキ",
+      "上空連打",
+      "雲雀",
+      "ジンガ",
+      "サーモメーター",
+      "お嬢ビート"
+    ],
+    "lineup": [
+      {
+        "name": "スーパーロバ",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "カー・ショー",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "パリストンズ",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "佐野もつに",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "JAM",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "ぐれウェザ～",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "トーキョーマッド",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "スーパートマト",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "オリオンハート",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "S字クランク",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "奈落おとし",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "カルボアナ",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "カレー記念日",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "TOP GOLD",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "グライシンガー",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "甘寧",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "かに当番",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "KT",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "ギュウニュウ",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "オニクラサキ",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "上空連打",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "雲雀",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "ジンガ",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "サーモメーター",
+        "order": 24,
+        "block": 3
+      },
+      {
+        "name": "お嬢ビート",
+        "order": 25,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-07-1930-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-07",
+    "month": 1,
+    "day": 7,
+    "time": "19:30",
+    "timeMinutes": 1170,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "パリストンズ",
+    "lineupOrder": true,
+    "performers": [
+      "バレンシア",
+      "たかや",
+      "仕立館",
+      "楓",
+      "御番菜",
+      "メルティ",
+      "マシン語感",
+      "ふりいくっ！",
+      "すがい",
+      "また会えると思ったから",
+      "小林トシ",
+      "俊ちゃん賢ちゃん",
+      "ダダ",
+      "昭和ジェンズ",
+      "九十州",
+      "流線リタ",
+      "まんばつばさ",
+      "たなよう",
+      "kome",
+      "桃船",
+      "しゃちほこダイナソー",
+      "高速ベビーカー",
+      "かもぴす"
+    ],
+    "lineup": [
+      {
+        "name": "バレンシア",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "たかや",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "仕立館",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "楓",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "御番菜",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "メルティ",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "マシン語感",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "ふりいくっ！",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "すがい",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "また会えると思ったから",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "小林トシ",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "俊ちゃん賢ちゃん",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "ダダ",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "昭和ジェンズ",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "九十州",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "流線リタ",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "まんばつばさ",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "たなよう",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "kome",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "桃船",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "しゃちほこダイナソー",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "高速ベビーカー",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "かもぴす",
+        "order": 24,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [
+      {
+        "order": 1,
+        "block": 1
+      }
+    ],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-08-1700-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-08",
+    "month": 1,
+    "day": 8,
+    "time": "17:00",
+    "timeMinutes": 1020,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "SundayMandyTuesdays",
+    "lineupOrder": true,
+    "performers": [
+      "サンライズ",
+      "南北もん",
+      "甘口メンマ",
+      "きしゃぽっぽ",
+      "エルダストリー",
+      "アイオライト",
+      "Vチキン田代",
+      "オスグッド",
+      "ウラマツ",
+      "XYZ",
+      "ソフトプーケット",
+      "アマフク",
+      "ココちゃん大統領",
+      "アイマイン",
+      "ぼうずくん",
+      "おじさんとおばさん",
+      "ザ・石像",
+      "トム。",
+      "月面ビート",
+      "赤スニーカー小僧",
+      "影坊主",
+      "towl",
+      "イカ墨",
+      "すけだち",
+      "岡本知己"
+    ],
+    "lineup": [
+      {
+        "name": "サンライズ",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "南北もん",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "甘口メンマ",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "きしゃぽっぽ",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "エルダストリー",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "アイオライト",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "Vチキン田代",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "オスグッド",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "ウラマツ",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "XYZ",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "ソフトプーケット",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "アマフク",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "ココちゃん大統領",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "アイマイン",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "ぼうずくん",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "おじさんとおばさん",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "ザ・石像",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "トム。",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "月面ビート",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "赤スニーカー小僧",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "影坊主",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "towl",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "イカ墨",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "すけだち",
+        "order": 24,
+        "block": 3
+      },
+      {
+        "name": "岡本知己",
+        "order": 25,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
+    "id": "2027-01-08-1930-agari-stage",
+    "eventType": "agari-stage",
+    "title": "アガり！ステージ",
+    "date": "2027-01-08",
+    "month": 1,
+    "day": 8,
+    "time": "19:30",
+    "timeMinutes": 1170,
+    "venue": "歌舞伎町Sparkle",
+    "mc": "きしゃぽっぽ",
+    "lineupOrder": true,
+    "performers": [
+      "雷切",
+      "焼肉末",
+      "100万ボルト",
+      "ミイラボックス",
+      "ユキホ",
+      "スンスーン",
+      "謝花",
+      "マルモウケ",
+      "SundayMandyTuesdays",
+      "ドッグファーザー",
+      "と金",
+      "純情六花",
+      "ニシカワシアター",
+      "バレンタイン",
+      "藤澤ひろ",
+      "とは言うものの",
+      "松井の為",
+      "まだ決めてなかった",
+      "かるかん",
+      "スライダー",
+      "松岡",
+      "表裏一体",
+      "カズアキとしゅうじろう",
+      "城ヶ崎綺羅"
+    ],
+    "lineup": [
+      {
+        "name": "雷切",
+        "order": 1,
+        "block": 1
+      },
+      {
+        "name": "焼肉末",
+        "order": 2,
+        "block": 1
+      },
+      {
+        "name": "100万ボルト",
+        "order": 3,
+        "block": 1
+      },
+      {
+        "name": "ミイラボックス",
+        "order": 4,
+        "block": 1
+      },
+      {
+        "name": "ユキホ",
+        "order": 5,
+        "block": 1
+      },
+      {
+        "name": "スンスーン",
+        "order": 6,
+        "block": 1
+      },
+      {
+        "name": "謝花",
+        "order": 7,
+        "block": 1
+      },
+      {
+        "name": "マルモウケ",
+        "order": 8,
+        "block": 1
+      },
+      {
+        "name": "SundayMandyTuesdays",
+        "order": 9,
+        "block": 1
+      },
+      {
+        "name": "ドッグファーザー",
+        "order": 10,
+        "block": 1
+      },
+      {
+        "name": "と金",
+        "order": 11,
+        "block": 2
+      },
+      {
+        "name": "純情六花",
+        "order": 12,
+        "block": 2
+      },
+      {
+        "name": "ニシカワシアター",
+        "order": 13,
+        "block": 2
+      },
+      {
+        "name": "バレンタイン",
+        "order": 14,
+        "block": 2
+      },
+      {
+        "name": "藤澤ひろ",
+        "order": 15,
+        "block": 2
+      },
+      {
+        "name": "とは言うものの",
+        "order": 16,
+        "block": 2
+      },
+      {
+        "name": "松井の為",
+        "order": 17,
+        "block": 2
+      },
+      {
+        "name": "まだ決めてなかった",
+        "order": 18,
+        "block": 2
+      },
+      {
+        "name": "かるかん",
+        "order": 19,
+        "block": 2
+      },
+      {
+        "name": "スライダー",
+        "order": 20,
+        "block": 2
+      },
+      {
+        "name": "松岡",
+        "order": 21,
+        "block": 3
+      },
+      {
+        "name": "表裏一体",
+        "order": 22,
+        "block": 3
+      },
+      {
+        "name": "カズアキとしゅうじろう",
+        "order": 23,
+        "block": 3
+      },
+      {
+        "name": "城ヶ崎綺羅",
+        "order": 24,
+        "block": 3
+      }
+    ],
+    "excludedSlots": [],
+    "stageResults": [
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "最優秀者"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "2位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "qualified",
+        "performers": [],
+        "label": "3位"
+      },
+      {
+        "status": "pending",
+        "displayStyle": "next-stage",
+        "performers": [],
+        "nextEventType": "sarani-agari-stage",
+        "label": "サラに！への進出"
+      }
+    ],
+    "ticket": {
+      "url": "https://ticket.fany.lol/event/detail/24558",
+      "linkLabel": "FANYチケット",
+      "purchaseNote": "※出演者からのチケット取り置き可能",
+      "streamingNote": "※配信はございません",
+      "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+    }
+  },
+  {
     "id": "2027-01-08-1930-kakeru-challenge-east",
     "eventType": "kakeru-challenge-east",
     "title": "Kakeru翔チャレンジバトルEAST",

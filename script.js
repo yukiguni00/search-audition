@@ -1549,7 +1549,13 @@ function getNextStageSectionsHTML(ev, favorites) {
 
 function getTicketLinkHTML(ev, targetId) {
   const ticket = getTicketInfo(ev);
-  const modernAgari = ev.eventType === "agari-stage" && /^2026-(?:11|12)-/.test(ev.date);
+  // Apply the common four-line format to subsequent アガり！ months only
+  // when the announcement actually specifies reservations and no streaming.
+  const modernAgari = ev.eventType === "agari-stage" && ev.date >= "2026-11-01"
+    && Boolean(ticket.url) && !ticket.links.length && !ticket.streamingUrl
+    && !ticket.presaleInfo && !ticket.priceInfo
+    && ticket.purchaseNote === "※出演者からのチケット取り置き可能"
+    && ["※配信はございません", "※配信はありません"].includes(ticket.streamingNote);
   const saraniAgari = ev.eventType === "sarani-agari-stage" && Boolean(ticket.url && ticket.purchaseNote && ticket.streamingNote);
   const winterFirst = ev.eventType === "audition-1st-east" && ev.date >= "2026-11-24" && ev.date <= "2026-12-17";
   if (modernAgari || saraniAgari || (winterFirst && targetId === "results")) {

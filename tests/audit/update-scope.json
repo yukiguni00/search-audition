@@ -1,20 +1,48 @@
 {
-  "base": "cb4390c4ecf9ec7ddca6f0de6bd6908a4e336f79",
+  "base": "051203e23c2b03ba53959ba202e68261c36de118",
   "events": {
-    "2026-12-21-1700-agari-stage": [
-      "stageResults"
+    "2027-01-04-1700-agari-stage": [
+      "@add"
     ],
-    "2026-12-21-1930-agari-stage": [
-      "stageResults"
+    "2027-01-04-1930-agari-stage": [
+      "@add"
     ],
-    "2026-12-24-1700-sarani-agari-stage": [
-      "performers"
+    "2027-01-05-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-05-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-06-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-06-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-07-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-07-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-08-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-08-1930-agari-stage": [
+      "@add"
     ]
   },
   "auditEvents": [
-    "2026-12-21-1700-agari-stage",
-    "2026-12-21-1930-agari-stage",
-    "2026-12-24-1700-sarani-agari-stage"
+    "2027-01-04-1700-agari-stage",
+    "2027-01-04-1930-agari-stage",
+    "2027-01-05-1700-agari-stage",
+    "2027-01-05-1930-agari-stage",
+    "2027-01-06-1700-agari-stage",
+    "2027-01-06-1930-agari-stage",
+    "2027-01-07-1700-agari-stage",
+    "2027-01-07-1930-agari-stage",
+    "2027-01-08-1700-agari-stage",
+    "2027-01-08-1930-agari-stage"
   ],
   "auditSchedules": []
 }
