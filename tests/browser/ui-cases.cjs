@@ -1494,3 +1494,49 @@ for(const width of [1280,390,375,320]) {
     }finally{await context.close();}
   });
 }
+
+for (const width of [1280,390,375,320]) {
+  test('1月アガり！ '+width+'px: 1/4〜8の香盤・MC・チケット・検索・お気に入り',{timeout:60000},async()=>{
+    const {context,page,errors}=await openPage(width,'2026-12-23T03:00:00Z',{live:true});
+    try {
+      const jan=readJSON('data/events/2027-01.json').filter(e=>e.eventType==='agari-stage'&&e.date>='2027-01-04'&&e.date<='2027-01-08');
+      assert.equal(jan.length,10);
+      await page.locator('#eventType').selectOption('agari-stage');
+      await page.locator('#month').selectOption('1');
+      for (const e of jan) {
+        const card=page.locator('#event-'+e.id);
+        assert.equal(await card.count(),1,e.id);
+        assert.equal(await card.locator('.lineup-block').count(),3,e.id);
+        assert.deepEqual(await card.locator('.lineup-block .star').evaluateAll(nodes=>nodes.map(n=>n.dataset.name)),e.performers,e.id);
+        assert.equal(await card.locator('.event-mc').textContent(),'MC：'+e.mc,e.id);
+        const note=card.locator('.ticket-note-unified');
+        assert.equal(await note.count(),1,e.id);
+        assert.deepEqual(await note.locator('.ticket-purchase-link > div').allTextContents(),['チケットの購入は FANY','もしくは出演者への取り置きも可能です']);
+        assert.equal(await note.locator('a').getAttribute('href'),'https://ticket.fany.lol/event/detail/24558');
+        assert.equal(await note.locator('.ticket-sale-info').textContent(),'※FANY一般発売：12月22日(火)10:00〜');
+        assert.equal(await note.locator('.ticket-streaming-note').textContent(),'※配信はありません');
+      }
+      const black=page.locator('#event-2027-01-07-1930-agari-stage');
+      assert.equal(await black.locator('.lineup-block .star').count(),23);
+      assert.equal(await black.locator('.lineup-block .star').first().getAttribute('data-name'),'バレンシア');
+      await page.locator('#day').selectOption('4');
+      await page.locator('#nameQuery').fill('やふつばき');
+      await page.waitForFunction(()=>new URL(location.href).searchParams.get('name')==='やふつばき');
+      const filtered=page.locator('#event-2027-01-04-1700-agari-stage');
+      assert.equal(await page.locator('#results .result-card').count(),1);
+      const star=filtered.locator('.star[data-name="やふつばき"]');
+      await star.click();
+      assert.equal(await star.getAttribute('aria-pressed'),'true');
+      await page.reload();
+      await readySearchPage(page);
+      assert.equal(await star.getAttribute('aria-pressed'),'true');
+      await page.locator('#clearBtn').click();
+      await page.locator('#month').selectOption('1');
+      await page.locator('#day').selectOption('8');
+      assert.equal(await page.locator('#event-2027-01-08-1930-agari-stage').count(),1);
+      assert.equal(await page.locator('#event-2027-01-08-1930-kakeru-challenge-east').count(),1);
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      assert.deepEqual(errors,[]);
+    }finally{await context.close();}
+  });
+}

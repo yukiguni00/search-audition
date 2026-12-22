@@ -13,7 +13,7 @@ test('全公演: カード会場・発売情報・チケットURLを元データ
     assert.ok(html.includes(`会場：${escaped(ev.venueDisplayName || ev.venue || '')}`), ev.id);
     const ticket = a.context.getTicketInfo(ev);
     if (ticket.saleInfo) {
-      const unified = (ev.eventType === 'agari-stage' && /^2026-(11|12)-/.test(ev.date)) ||
+      const unified = (ev.eventType === 'agari-stage' && ev.date >= '2026-11-01' && ticket.url && !ticket.links.length && !ticket.streamingUrl && !ticket.presaleInfo && !ticket.priceInfo && ticket.purchaseNote === '※出演者からのチケット取り置き可能' && ['※配信はございません', '※配信はありません'].includes(ticket.streamingNote)) ||
         (ev.eventType === 'audition-1st-east' && ev.date >= '2026-11-24' && ev.date <= '2026-12-17') ||
         (ev.eventType === 'sarani-agari-stage' && ticket.url && ticket.purchaseNote && ticket.streamingNote);
       const expected = unified ? ticket.saleInfo.replace(
@@ -124,5 +124,41 @@ test('セッション内の名前と日時を同じ公演として検索、お�
   a.set('aliasData', readJSON('data/performer-aliases.json'));
   for (const group of a.context.aliasData.aliases) for (const oldName of group.aliases) {
     assert.equal(a.context.normalizeText(oldName), a.context.normalizeText(group.currentName));
+  }
+});
+
+test('2027年1月のアガり！: 1/4〜8の10公演は12月と同じ4行の案内', () => {
+  const a = loadApp();
+  const jan = all.filter(e => e.eventType === 'agari-stage' && e.date >= '2027-01-04' && e.date <= '2027-01-08');
+  assert.equal(jan.length, 10);
+  for (const e of jan) {
+    const html = a.context.getTicketLinkHTML(e, 'results');
+    assert.match(html, /ticket-note-unified/);
+    assert.ok(html.includes('href="https://ticket.fany.lol/event/detail/24558"'));
+    assert.match(html, /チケットの購入は .*?>FANY<\/a>/);
+    assert.ok(html.includes('もしくは出演者への取り置きも可能です'));
+    assert.ok(html.includes('※FANY一般発売：12月22日(火)10:00〜'));
+    assert.ok(html.includes('※配信はありません'));
+  }
+});
+
+test('今後のアガり！: 明示された条件のときのみ共通4行を適用し、配信・先行受付・料金等を失わない', () => {
+  const a = loadApp();
+  const ev = {eventType:'agari-stage',date:'2099-02-01',ticket:{
+    url:'https://example.com/ticket',linkLabel:'FANYチケット',
+    purchaseNote:'※出演者からのチケット取り置き可能',streamingNote:'※配信はございません',
+    saleInfo:'一般発売：2099年1月22日（木）10:00～',
+  }};
+  assert.match(a.context.getTicketLinkHTML(ev,'results'),/ticket-note-unified/);
+  for (const change of [
+    {streamingNote:'※配信あり'}, {streamingUrl:'https://example.com/stream'},
+    {purchaseNote:''}, {presaleInfo:'先行受付'}, {priceInfo:'前売1,500円'},
+    {links:[{url:'https://example.com/other',label:'1部',date:'2099-02-01',time:'17:00'}]},
+  ]) {
+    const html = a.context.getTicketLinkHTML({...ev,ticket:{...ev.ticket,...change}},'results');
+    assert.doesNotMatch(html,/ticket-note-unified/);
+    for (const [key,value] of Object.entries(change)) {
+      if (typeof value === 'string' && value) assert.ok(html.includes(value), key);
+    }
   }
 });
