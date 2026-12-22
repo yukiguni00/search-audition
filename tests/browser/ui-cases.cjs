@@ -8,6 +8,7 @@ const { root, readJSON } = require('../helpers/app.cjs');
 const { chromium } = require('playwright');
 const {scenarioEvents} = require('../helpers/november-scenario.cjs');
 const {expectedPendingCards} = require('../helpers/pending-cards.cjs');
+const noticeCases = readJSON('tests/fixtures/site-notice-cases.json');
 const published = scenarioEvents();
 const scenarioFiles = new Map(readJSON('data/events-index.json').files.map(file =>
   ['/data/' + file, JSON.stringify(scenarioEvents('data/' + file))]));
@@ -39,9 +40,16 @@ after(async () => {
   if (browser) await browser.close();
   if (server) await new Promise(resolve => server.close(resolve));
 });
-async function openPage(width, now = '2026-10-24T03:00:00Z', {live = false, query = ''} = {}) {
+async function openPage(width, now = '2026-10-24T03:00:00Z', {live = false, query = '', noticeFixture} = {}) {
   const context = await browser.newContext({extraHTTPHeaders:live ? {} : {'x-november-scenario':'1'}, viewport:{width,height:844}, timezoneId:'Asia/Tokyo', isMobile:width<500, hasTouch:width<500});
-  await context.route('**/*', route => new URL(route.request().url()).origin === baseURL ? route.continue() : route.abort());
+  await context.route('**/*', route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== baseURL) return route.abort();
+    if (noticeFixture !== undefined && url.pathname === '/data/site-notice.json') {
+      return route.fulfill({ json: noticeFixture });
+    }
+    return route.continue();
+  });
   await context.addInitScript(now => { Date.now = () => new Date(now).getTime(); }, now);
   const page = await context.newPage();
   const errors = [];
@@ -1262,14 +1270,54 @@ for(const width of [1280,320]){
   });
 }
 
+// Fixture expectations are written independently from production data and renderer.
+async function assertNotice(page, expectedText) {
+  assert.equal(await page.locator('#siteNotice').isVisible(), expectedText !== null);
+  const spans = page.locator('#siteNoticeTrack > span');
+  assert.deepEqual(await spans.allTextContents(), expectedText === null ? [] : [expectedText, expectedText],
+    '全角区切りを含む正確な文字列とループ用の同一2要素');
+  if (expectedText === null) {
+    assert.equal(await page.locator('#siteNoticeTrack').textContent(), '', '非表示時は案内を残さない');
+  }
+}
+
+for (const { name, notice, expectedText } of noticeCases) {
+  // Preserve the four-width notice coverage of the previous v6/winter browser tests.
+  const widths = name === noticeCases[0].name ? [1280,390,375,320] : [390];
+  for (const width of widths) {
+    test(`固定のお知らせ ${width}px: ${name}`, {timeout:30000}, async () => {
+      const {context, page, errors} = await openPage(width, '2026-11-17T03:00:00Z', {noticeFixture:notice});
+      try {
+        await assertNotice(page, expectedText);
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+        assert.deepEqual(errors, []);
+      } finally { await context.close(); }
+    });
+  }
+}
+
+for (const width of [1280,390,375,320]) {
+  test(`本番のお知らせ ${width}px: JSON読み込みと表示の結線`, {timeout:30000}, async () => {
+    // This verifies delivery/rendering, not editorial correctness. The latter is reviewed in the PR.
+    const notice = readJSON('data/site-notice.json');
+    const expectations = notice.items.map(item => [
+      (item.label ? item.label + ' ' : '') + item.message,
+      item.detail
+    ].filter(Boolean).join('　'));
+    const expectedText = notice.enabled && expectations.length ? expectations.join('　／　') : null;
+    const {context, page, errors} = await openPage(width, '2026-11-17T03:00:00Z', {live:true});
+    try {
+      await assertNotice(page, expectedText);
+      assert.deepEqual(errors, []);
+    } finally { await context.close(); }
+  });
+}
+
 for(const width of [1280,390,375,320]){
  test(`v6 ${width}px: MC検索・過去MC・順序・短い案内・URL復元・SR件数・既存保存`,{timeout:60000},async()=>{
  const {context,page,errors}=await openPage(width,'2026-11-11T03:00:00Z');try{
  assert.equal(await page.locator('h1').textContent(),'オーディション EAST・アガり！ステージ出演者検索（非公式）');assert.equal(await page.locator('h1 br').count(),1);assert.equal(await page.locator('.hero-title-main').evaluate(el=>{const range=document.createRange();range.selectNodeContents(el);return range.getClientRects().length;}),1,'タイトル先頭行は折り返さない');assert.equal(await page.locator('.hero p,#shareSearchBtn,#shareSearchFallback,#resultNote').count(),0);
  assert.equal(await page.locator('#searchResultSummary').getAttribute('class'),'visually-hidden');assert.equal(await page.locator('#searchResultSummary').getAttribute('role'),'status');assert.equal(await page.locator('footer a[href="https://x.com/agaristage"]').count(),1);
- assert.equal(await page.locator('#siteNotice').isVisible(),true);
- assert.equal(await page.locator('#siteNoticeTrack span').count(),2,'流れる告知はシームレスループ用に同じ内容を2回描画');
- assert.equal((await page.locator('#siteNoticeTrack span').first().textContent()).replace(/\s+/g,' '),'🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です） ⚠️ 吉本のタレント検索サービスのリニューアル後、一部のプロフィールリンクから情報を確認できない場合があります');
  await page.locator('#eventType').selectOption('agari-stage');await page.locator('#month').selectOption('11');await page.locator('#day').selectOption('2');await page.locator('#nameQuery').fill(' サンライズ ');
  await page.waitForFunction(()=>new URL(location.href).searchParams.get('name')===' サンライズ ');await page.locator('#archiveBody').waitFor({state:'visible'});
  const card=page.locator('#event-2026-11-02-1700-agari-stage');assert.equal(await card.locator('.event-mc .mc-name.search-match').count(),1);assert.equal(await card.locator('.event-mc .star').count(),0);
@@ -1351,11 +1399,10 @@ for(const width of [1280,390,375,320]){
 }
 
 for(const width of [1280,390,375,320]){
-  test('12月期1st目視校正後 '+width+'px: 新規33公演・会場/チケット別・目視確認告知・検索URL・表示幅',{timeout:60000},async()=>{
+  test('12月期1st目視校正後 '+width+'px: 新規33公演・会場/チケット別・検索URL・表示幅',{timeout:60000},async()=>{
     const {context,page,errors}=await openPage(width,'2026-11-17T03:00:00Z');
     try{
       assert.equal(winterFirst.length,33);
-      assert.equal((await page.locator('#siteNoticeTrack span').first().textContent()).trim(),'🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です）　⚠️ 吉本のタレント検索サービスのリニューアル後、一部のプロフィールリンクから情報を確認できない場合があります');
       await page.locator('#eventType').selectOption('audition-1st-east');
       await page.locator('#month').selectOption('11');
       await page.locator('#day').selectOption('30');

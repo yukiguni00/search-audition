@@ -1,7 +1,6 @@
 'use strict';
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {readJSON}=require('./helpers/app.cjs');
 const {scenarioEvents, loadScenarioApp}=require('./helpers/november-scenario.cjs');
 
 const all=scenarioEvents('data/events.json');
@@ -440,6 +439,4 @@ test('追加確認の3組は確定表記、2組の判読不可は両候補検索
    assert.deepEqual(all.find(e=>e.id===spec.firstId),first);
  }
  assert.equal(monthly.filter(e=>e.eventType==='agari-stage').reduce((n,e)=>n+e.performers.length,0),907);
- const notice=readJSON('data/site-notice.json');
- assert.match(notice.items[0].message,/出演者名は目視確認中です/,'未校正の告知を維持');
 });
