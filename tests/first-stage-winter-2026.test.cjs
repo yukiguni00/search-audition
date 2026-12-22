@@ -1,6 +1,6 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {assertVMEqual, readJSON}=require('./helpers/app.cjs');
+const {assertVMEqual}=require('./helpers/app.cjs');
 const {scenarioEvents, loadScenarioApp}=require('./helpers/november-scenario.cjs');
 const all=scenarioEvents('data/events.json');
 const winter=all.filter(e=>e.eventType==='audition-1st-east' && e.date>='2026-11-24' && e.date<='2026-12-17');
@@ -305,7 +305,6 @@ const fixes=[
     "楽しいスポーツぷるぷるつんつん"
   ]
 ];
-const targetNotice="🆕 12月アガり！ステージの香盤を掲載しました（出演者名は目視確認中です）　⚠️ 吉本のタレント検索サービスのリニューアル後、一部のプロフィールリンクから情報を確認できない場合があります";
 
 test('11/24〜12/17 1st新規33公演・841出演記録と開催時刻・欠場枠',()=>{
   assert.equal(winter.length,33);
@@ -399,16 +398,8 @@ test('目視修正済みの22件を1-based香盤位置へそのまま反映（�
     assert.equal(e.performers[index-1],name,date+time+' #'+index);
   }
 });
-test('12月アガり初稿の目視確認中告知とプロフィール案内を表示',()=>{
-  const notice=readJSON('data/site-notice.json');
-  assert.equal(notice.enabled,true);
-  assert.equal(notice.items.length,1);
-  const item=notice.items[0];
-  const shown=(item.label?item.label+' ':'')+item.message+(item.detail?'　'+item.detail:'');
-  assert.equal(shown,targetNotice);
+test('11/24 16:00の1st公演が日付・種別・開演時刻で検索できる',()=>{
   const a=loadScenarioApp();
-  assert.equal(item.label,'🆕');
-  assert.ok(shown.includes('吉本のタレント検索サービス'));
   assert.equal(a.context.eventMatchesFilters(winter[0],{nameQuery:'',eventType:'audition-1st-east',month:'11',day:'24',hour:'16'}),true);
 });
 

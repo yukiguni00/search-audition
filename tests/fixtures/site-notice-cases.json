@@ -1,0 +1,39 @@
+[
+  {
+    "name": "単一項目・ラベルと全角区切り",
+    "notice": {
+      "enabled": true,
+      "items": [
+        {"label": "📢", "message": "テスト公演のお知らせ", "detail": "テストの補足案内", "updatedAt": "2026-01-01"}
+      ]
+    },
+    "expectedText": "📢 テスト公演のお知らせ　テストの補足案内"
+  },
+  {
+    "name": "複数項目・順序・任意のラベルと補足",
+    "notice": {
+      "enabled": true,
+      "items": [
+        {"label": "📢", "message": "最初の案内", "detail": "最初の補足", "updatedAt": "2026-01-01"},
+        {"label": "", "message": "次の案内", "detail": "", "updatedAt": "2026-01-02"},
+        {"label": "ℹ️", "message": "最後の案内", "detail": "", "updatedAt": "2026-01-03"}
+      ]
+    },
+    "expectedText": "📢 最初の案内　最初の補足　／　次の案内　／　ℹ️ 最後の案内"
+  },
+  {
+    "name": "enabled false・項目があっても非表示",
+    "notice": {
+      "enabled": false,
+      "items": [
+        {"label": "📢", "message": "表示されない案内", "detail": "非表示の補足", "updatedAt": "2026-01-01"}
+      ]
+    },
+    "expectedText": null
+  },
+  {
+    "name": "items 空配列・非表示",
+    "notice": {"enabled": true, "items": []},
+    "expectedText": null
+  }
+]
