@@ -30,7 +30,10 @@ test('12/12–13本番: 極6組の出演部・開場・開演・終演・各部�
 });
 
 test('12/12–13本番: 未割当カード解消、名前・日付検索・お気に入り・各部表示が一致', () => {
-  const a=loadApp(live);
+  // Replay this completed cycle only. Later 2nd results can legitimately add
+  // another favorite entry for the same performer; they were not published
+  // at the simulated date of this historical regression.
+  const a=loadApp(live.filter(e=>e.date<='2026-12-13'));
   a.run('todayString=()=>"2026-12-12"');
   assert.equal(a.context.getPendingStageGroups(filters).length,0);
   for (const [id,date,time,open,end,names] of expected) {
@@ -49,4 +52,33 @@ test('12/12–13本番: 未割当カード解消、名前・日付検索・お�
       assertVMEqual(a.context.getFavoriteScheduleData().eventGroups.filter(g=>g.event.eventType===eventType).map(g=>g.event.id),[id]);
     }
   }
+});
+
+test('同じ芸人が極の別サイクルに進出: 確定枠と日程未定の進出予定を分離し、過去公演を除外', () => {
+  // Synthetic two-cycle scenario. Do not bind an unknown real schedule to a date.
+  const name='検証用の芸人', eventType='kiwami-grand-battle-east';
+  const slot={id:'test-confirmed-grand',eventType,title:'グランドバトルEAST',
+    date:'2099-02-01',month:2,day:1,time:'17:00',timeMinutes:1020,
+    venue:'検証会場',performers:[name]};
+  const advance=(id,date,details)=>({id,eventType:'audition-2nd-east',date,
+    performers:[name],stageResults:[{status:'advanced',displayStyle:'qualified',
+      label:'極グランドバトルEAST進出者',performers:[name],nextEventType:eventType,
+      nextEventTitle:'グランドバトルEAST（出演部未定）',...details}]});
+  const a=loadApp([
+    advance('test-source-confirmed','2099-01-01',{nextDate:slot.date,nextTime:slot.time,nextVenue:slot.venue}),
+    slot,
+    advance('test-source-undated','2099-01-11',{}),
+  ]);
+  const allFilters={nameQuery:'',eventType,month:'all',day:'all',hour:'all'};
+  const pendingId='pending-kiwami-grand-battle-east-undecided-undecided';
+  a.run('todayString=()=>"2099-01-15"');
+  const groups=a.context.getPendingStageGroups(allFilters);
+  assertVMEqual(groups.map(g=>[g.id,g.nextDate,g.names]),[[pendingId,'',[name]]]);
+  assert.equal(a.context.getPendingStageGroups({...allFilters,month:'2'}).length,0,'日程未定を既知の月に割り当てない');
+  a.set('testName',name);
+  a.run('saveFavorites([normalizeText(testName)])');
+  const favorites=()=>a.context.getFavoriteScheduleData().eventGroups.filter(g=>g.event.eventType===eventType);
+  assertVMEqual(favorites().map(g=>[g.event.id,g.event.date,g.names]),[[slot.id,slot.date,[name]],[pendingId,'',[name]]]);
+  a.run('todayString=()=>"2099-02-02"');
+  assertVMEqual(favorites().map(g=>[g.event.id,g.event.date,g.names]),[[pendingId,'',[name]]]);
 });
