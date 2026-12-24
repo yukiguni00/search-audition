@@ -7,5 +7,11 @@
     "type": "kakeru-challenge-east",
     "start": "2027-01-08",
     "sourceStart": "2026-12-23"
+  },
+  {
+    "type": "kiwami-grand-battle-east",
+    "start": "2027-02-13",
+    "end": "2027-02-14",
+    "sourceStart": "2026-12-23"
   }
 ]

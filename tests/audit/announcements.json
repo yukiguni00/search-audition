@@ -1030,7 +1030,11 @@
           ],
           "displayStyle": "qualified",
           "nextEventType": "kiwami-grand-battle-east",
-          "nextEventTitle": "グランドバトルEAST（出演部未定）"
+          "nextEventTitle": "グランドバトルEAST（出演部未定）",
+          "nextDate": "2027-02-13",
+          "nextDateEnd": "2027-02-14",
+          "nextTime": "出演公演未定",
+          "nextVenue": "渋谷よしもと漫才劇場"
         },
         {
           "status": "advanced",
@@ -1104,7 +1108,11 @@
           ],
           "displayStyle": "qualified",
           "nextEventType": "kiwami-grand-battle-east",
-          "nextEventTitle": "グランドバトルEAST（出演部未定）"
+          "nextEventTitle": "グランドバトルEAST（出演部未定）",
+          "nextDate": "2027-02-13",
+          "nextDateEnd": "2027-02-14",
+          "nextTime": "出演公演未定",
+          "nextVenue": "渋谷よしもと漫才劇場"
         },
         {
           "status": "advanced",
@@ -1173,7 +1181,11 @@
           ],
           "displayStyle": "qualified",
           "nextEventType": "kiwami-grand-battle-east",
-          "nextEventTitle": "グランドバトルEAST（出演部未定）"
+          "nextEventTitle": "グランドバトルEAST（出演部未定）",
+          "nextDate": "2027-02-13",
+          "nextDateEnd": "2027-02-14",
+          "nextTime": "出演公演未定",
+          "nextVenue": "渋谷よしもと漫才劇場"
         },
         {
           "status": "advanced",
@@ -3306,6 +3318,82 @@
           "purchaseNote": "※出演者からのチケット取り置き可能",
           "streamingNote": "※配信はございません",
           "saleInfo": "一般発売：2026年12月22日（火）10:00～"
+        }
+      }
+    },
+    "2027-02-13-1700-kiwami-grand-battle-east-1": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2027-02-13",
+        "time": "17:00",
+        "title": "グランドバトルEAST 第一部",
+        "venue": "渋谷よしもと漫才劇場",
+        "openTime": "16:45",
+        "lineupOrder": false,
+        "performers": [],
+        "eventNotice": "公演枠のみ掲載。2ndステージからの進出者8組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+        "ticket": {
+          "url": "https://ticket.fany.lol/event/detail/24593/62792",
+          "linkLabel": "FANYチケット",
+          "presaleInfo": "※プレミアム会員先行・FANY ID会員先行 抽選受付：12月25日(金)11:00〜12月28日(月)11:00",
+          "saleInfo": "※FANY一般発売：1月5日(火)10:00〜"
+        }
+      }
+    },
+    "2027-02-13-2015-kiwami-grand-battle-east-2": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2027-02-13",
+        "time": "20:15",
+        "title": "グランドバトルEAST 第二部",
+        "venue": "渋谷よしもと漫才劇場",
+        "openTime": "20:00",
+        "lineupOrder": false,
+        "performers": [],
+        "eventNotice": "公演枠のみ掲載。2ndステージからの進出者8組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+        "ticket": {
+          "url": "https://ticket.fany.lol/event/detail/24593/62793",
+          "linkLabel": "FANYチケット",
+          "presaleInfo": "※プレミアム会員先行・FANY ID会員先行 抽選受付：12月25日(金)11:00〜12月28日(月)11:00",
+          "saleInfo": "※FANY一般発売：1月5日(火)10:00〜"
+        }
+      }
+    },
+    "2027-02-14-1700-kiwami-grand-battle-east-3": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2027-02-14",
+        "time": "17:00",
+        "title": "グランドバトルEAST 第三部",
+        "venue": "渋谷よしもと漫才劇場",
+        "openTime": "16:45",
+        "lineupOrder": false,
+        "performers": [],
+        "eventNotice": "公演枠のみ掲載。2ndステージからの進出者8組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+        "ticket": {
+          "url": "https://ticket.fany.lol/event/detail/24593/62794",
+          "linkLabel": "FANYチケット",
+          "presaleInfo": "※プレミアム会員先行・FANY ID会員先行 抽選受付：12月25日(金)11:00〜12月28日(月)11:00",
+          "saleInfo": "※FANY一般発売：1月5日(火)10:00〜"
+        }
+      }
+    },
+    "2027-02-14-2015-kiwami-grand-battle-east-4": {
+      "show": {
+        "eventType": "kiwami-grand-battle-east",
+        "date": "2027-02-14",
+        "time": "20:15",
+        "title": "グランドバトルEAST 第四部",
+        "venue": "渋谷よしもと漫才劇場",
+        "openTime": "20:00",
+        "lineupOrder": false,
+        "performers": [],
+        "eventNotice": "公演枠のみ掲載。2ndステージからの進出者8組の出演部・出演順は未発表です。劇場所属芸人の出演者情報は掲載対象外です。",
+        "ticket": {
+          "url": "https://ticket.fany.lol/event/detail/24593/62795",
+          "linkLabel": "FANYチケット",
+          "presaleInfo": "※プレミアム会員先行・FANY ID会員先行 抽選受付：12月25日(金)11:00〜12月28日(月)11:00",
+          "saleInfo": "※FANY一般発売：1月5日(火)10:00〜"
         }
       }
     }

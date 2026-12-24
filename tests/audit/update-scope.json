@@ -1,5 +1,5 @@
 {
-  "base": "a4024e959130689801906cc12cec8f23c471fb26",
+  "base": "a594a296f66fbec179ccb0026f50661b4ae486af",
   "events": {
     "2026-12-23-1330-audition-2nd-east-1": [
       "stageResults"
@@ -10,17 +10,27 @@
     "2026-12-23-1930-audition-2nd-east-3": [
       "stageResults"
     ],
-    "2027-01-08-1930-kakeru-challenge-east": [
-      "performers",
-      "performerLabel",
-      "eventNotice"
+    "2027-02-13-1700-kiwami-grand-battle-east-1": [
+      "@add"
+    ],
+    "2027-02-13-2015-kiwami-grand-battle-east-2": [
+      "@add"
+    ],
+    "2027-02-14-1700-kiwami-grand-battle-east-3": [
+      "@add"
+    ],
+    "2027-02-14-2015-kiwami-grand-battle-east-4": [
+      "@add"
     ]
   },
   "auditEvents": [
     "2026-12-23-1330-audition-2nd-east-1",
     "2026-12-23-1630-audition-2nd-east-2",
     "2026-12-23-1930-audition-2nd-east-3",
-    "2027-01-08-1930-kakeru-challenge-east"
+    "2027-02-13-1700-kiwami-grand-battle-east-1",
+    "2027-02-13-2015-kiwami-grand-battle-east-2",
+    "2027-02-14-1700-kiwami-grand-battle-east-3",
+    "2027-02-14-2015-kiwami-grand-battle-east-4"
   ],
   "auditSchedules": []
 }
