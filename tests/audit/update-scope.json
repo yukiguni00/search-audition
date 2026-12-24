@@ -1,48 +1,26 @@
 {
-  "base": "051203e23c2b03ba53959ba202e68261c36de118",
+  "base": "a4024e959130689801906cc12cec8f23c471fb26",
   "events": {
-    "2027-01-04-1700-agari-stage": [
-      "@add"
+    "2026-12-23-1330-audition-2nd-east-1": [
+      "stageResults"
     ],
-    "2027-01-04-1930-agari-stage": [
-      "@add"
+    "2026-12-23-1630-audition-2nd-east-2": [
+      "stageResults"
     ],
-    "2027-01-05-1700-agari-stage": [
-      "@add"
+    "2026-12-23-1930-audition-2nd-east-3": [
+      "stageResults"
     ],
-    "2027-01-05-1930-agari-stage": [
-      "@add"
-    ],
-    "2027-01-06-1700-agari-stage": [
-      "@add"
-    ],
-    "2027-01-06-1930-agari-stage": [
-      "@add"
-    ],
-    "2027-01-07-1700-agari-stage": [
-      "@add"
-    ],
-    "2027-01-07-1930-agari-stage": [
-      "@add"
-    ],
-    "2027-01-08-1700-agari-stage": [
-      "@add"
-    ],
-    "2027-01-08-1930-agari-stage": [
-      "@add"
+    "2027-01-08-1930-kakeru-challenge-east": [
+      "performers",
+      "performerLabel",
+      "eventNotice"
     ]
   },
   "auditEvents": [
-    "2027-01-04-1700-agari-stage",
-    "2027-01-04-1930-agari-stage",
-    "2027-01-05-1700-agari-stage",
-    "2027-01-05-1930-agari-stage",
-    "2027-01-06-1700-agari-stage",
-    "2027-01-06-1930-agari-stage",
-    "2027-01-07-1700-agari-stage",
-    "2027-01-07-1930-agari-stage",
-    "2027-01-08-1700-agari-stage",
-    "2027-01-08-1930-agari-stage"
+    "2026-12-23-1330-audition-2nd-east-1",
+    "2026-12-23-1630-audition-2nd-east-2",
+    "2026-12-23-1930-audition-2nd-east-3",
+    "2027-01-08-1930-kakeru-challenge-east"
   ],
   "auditSchedules": []
 }
