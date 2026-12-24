@@ -24169,7 +24169,39 @@
     },
     "venueDisplayName": "R'sアートコート",
     "hideOpenTime": true,
-    "lineupOrder": true
+    "lineupOrder": true,
+    "stageResults": [
+      {
+        "status": "advanced",
+        "label": "極グランドバトルEAST進出者",
+        "performers": [
+          "にしだっくす",
+          "ピーチキャッスル"
+        ],
+        "displayStyle": "qualified",
+        "nextEventType": "kiwami-grand-battle-east",
+        "nextEventTitle": "グランドバトルEAST（出演部未定）"
+      },
+      {
+        "status": "advanced",
+        "label": "翔チャレンジバトルEAST進出者",
+        "performers": [
+          "キャツミ",
+          "サクラダ前線",
+          "ボンベイ",
+          "キイロイゾウサン",
+          "ネネネ",
+          "ガチ銀河",
+          "トラモチーフ"
+        ],
+        "displayStyle": "qualified",
+        "nextEventType": "kakeru-challenge-east",
+        "nextEventTitle": "Kakeru翔チャレンジバトルEAST",
+        "nextDate": "2027-01-08",
+        "nextTime": "19:30",
+        "nextVenue": "渋谷よしもと漫才劇場"
+      }
+    ]
   },
   {
     "id": "2026-12-23-1630-audition-2nd-east-2",
@@ -24214,7 +24246,34 @@
     },
     "venueDisplayName": "R'sアートコート",
     "hideOpenTime": true,
-    "lineupOrder": true
+    "lineupOrder": true,
+    "stageResults": [
+      {
+        "status": "advanced",
+        "label": "極グランドバトルEAST進出者",
+        "performers": [
+          "でっかい！くぼた",
+          "パピヨン",
+          "スカイサーキット"
+        ],
+        "displayStyle": "qualified",
+        "nextEventType": "kiwami-grand-battle-east",
+        "nextEventTitle": "グランドバトルEAST（出演部未定）"
+      },
+      {
+        "status": "advanced",
+        "label": "翔チャレンジバトルEAST進出者",
+        "performers": [
+          "私と〇〇の関係"
+        ],
+        "displayStyle": "qualified",
+        "nextEventType": "kakeru-challenge-east",
+        "nextEventTitle": "Kakeru翔チャレンジバトルEAST",
+        "nextDate": "2027-01-08",
+        "nextTime": "19:30",
+        "nextVenue": "渋谷よしもと漫才劇場"
+      }
+    ]
   },
   {
     "id": "2026-12-23-1930-audition-2nd-east-3",
@@ -24260,7 +24319,40 @@
     },
     "venueDisplayName": "R'sアートコート",
     "hideOpenTime": true,
-    "lineupOrder": true
+    "lineupOrder": true,
+    "stageResults": [
+      {
+        "status": "advanced",
+        "label": "極グランドバトルEAST進出者",
+        "performers": [
+          "きっと君はくるさ",
+          "バイバイスプリット",
+          "ドゥダダ"
+        ],
+        "displayStyle": "qualified",
+        "nextEventType": "kiwami-grand-battle-east",
+        "nextEventTitle": "グランドバトルEAST（出演部未定）"
+      },
+      {
+        "status": "advanced",
+        "label": "翔チャレンジバトルEAST進出者",
+        "performers": [
+          "ひぐちこうめ",
+          "また会えると思ったから",
+          "なでなでボーイ",
+          "パチューカ",
+          "微笑みの国",
+          "ゴーヤゴー",
+          "ストロングブルジュニア"
+        ],
+        "displayStyle": "qualified",
+        "nextEventType": "kakeru-challenge-east",
+        "nextEventTitle": "Kakeru翔チャレンジバトルEAST",
+        "nextDate": "2027-01-08",
+        "nextTime": "19:30",
+        "nextVenue": "渋谷よしもと漫才劇場"
+      }
+    ]
   },
   {
     "id": "2026-12-24-1700-sarani-agari-stage",
@@ -26314,14 +26406,31 @@
     "timeMinutes": 1170,
     "venue": "渋谷よしもと漫才劇場",
     "lineupOrder": false,
-    "performers": [],
-    "eventNotice": "※12月23日のオーディション2ndステージにて進出者が決定します。劇場所属芸人・MCは掲載対象外です。",
+    "performers": [
+      "キャツミ",
+      "サクラダ前線",
+      "ひぐちこうめ",
+      "ボンベイ",
+      "私と〇〇の関係",
+      "キイロイゾウサン",
+      "ネネネ",
+      "また会えると思ったから",
+      "なでなでボーイ",
+      "ガチ銀河",
+      "パチューカ",
+      "微笑みの国",
+      "ゴーヤゴー",
+      "ストロングブルジュニア",
+      "トラモチーフ"
+    ],
+    "eventNotice": "オーディションから進出した15組のみ掲載しています。記載順は香盤順ではありません。既存の劇場所属芸人・MCは掲載対象外です。",
     "ticket": {
       "url": "https://ticket.fany.lol/event/detail/23561/60128",
       "linkLabel": "FANYチケット",
       "saleInfo": "※FANY一般発売：12月13日(日)10:00〜",
       "streamingNote": "※配信あり",
       "presaleInfo": "※FANY先行受付：12月9日(水)11:00〜12月11日(金)11:00"
-    }
+    },
+    "performerLabel": "12/23の2ndステージからの進出者（15組・香盤順未確認）"
   }
 ]
