@@ -1,36 +1,80 @@
 {
-  "base": "a594a296f66fbec179ccb0026f50661b4ae486af",
+  "base": "41ca93acbef2d8db7e93bf9899d11333ae7ea8bf",
   "events": {
-    "2026-12-23-1330-audition-2nd-east-1": [
-      "stageResults"
-    ],
-    "2026-12-23-1630-audition-2nd-east-2": [
-      "stageResults"
-    ],
-    "2026-12-23-1930-audition-2nd-east-3": [
-      "stageResults"
-    ],
-    "2027-02-13-1700-kiwami-grand-battle-east-1": [
+    "2027-01-12-1700-agari-stage": [
       "@add"
     ],
-    "2027-02-13-2015-kiwami-grand-battle-east-2": [
+    "2027-01-12-1930-agari-stage": [
       "@add"
     ],
-    "2027-02-14-1700-kiwami-grand-battle-east-3": [
+    "2027-01-13-1700-agari-stage": [
       "@add"
     ],
-    "2027-02-14-2015-kiwami-grand-battle-east-4": [
+    "2027-01-13-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-14-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-14-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-15-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-15-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-18-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-18-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-19-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-19-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-20-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-20-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-21-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-21-1930-agari-stage": [
+      "@add"
+    ],
+    "2027-01-22-1700-agari-stage": [
+      "@add"
+    ],
+    "2027-01-22-1930-agari-stage": [
       "@add"
     ]
   },
   "auditEvents": [
-    "2026-12-23-1330-audition-2nd-east-1",
-    "2026-12-23-1630-audition-2nd-east-2",
-    "2026-12-23-1930-audition-2nd-east-3",
-    "2027-02-13-1700-kiwami-grand-battle-east-1",
-    "2027-02-13-2015-kiwami-grand-battle-east-2",
-    "2027-02-14-1700-kiwami-grand-battle-east-3",
-    "2027-02-14-2015-kiwami-grand-battle-east-4"
+    "2027-01-12-1700-agari-stage",
+    "2027-01-12-1930-agari-stage",
+    "2027-01-13-1700-agari-stage",
+    "2027-01-13-1930-agari-stage",
+    "2027-01-14-1700-agari-stage",
+    "2027-01-14-1930-agari-stage",
+    "2027-01-15-1700-agari-stage",
+    "2027-01-15-1930-agari-stage",
+    "2027-01-18-1700-agari-stage",
+    "2027-01-18-1930-agari-stage",
+    "2027-01-19-1700-agari-stage",
+    "2027-01-19-1930-agari-stage",
+    "2027-01-20-1700-agari-stage",
+    "2027-01-20-1930-agari-stage",
+    "2027-01-21-1700-agari-stage",
+    "2027-01-21-1930-agari-stage",
+    "2027-01-22-1700-agari-stage",
+    "2027-01-22-1930-agari-stage"
   ],
   "auditSchedules": []
 }
